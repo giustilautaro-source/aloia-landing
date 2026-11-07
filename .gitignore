@@ -1,0 +1,6 @@
+# copia local de la app de aloia (solo para imitar pantallas; no se publica)
+_referencia/
+# capturas de muestra y configuración local
+muestras/
+.claude/
+.DS_Store
