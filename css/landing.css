@@ -250,6 +250,12 @@ img,svg{display:block}
 .confianza li{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
 .confianza svg{width:17px;height:17px;padding:2px;border-radius:50%;background:var(--ok-fondo);color:var(--ok);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
+/* clientes: nombres reales, sin logos */
+.clientes{max-width:1180px;margin:0 auto;padding:28px 24px 16px;text-align:center}
+.clientes p{margin:0;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-tenue)}
+.clientes ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 56px}
+.clientes li{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.03em;color:var(--tinta-suave)}
+
 /* carga automática: 3 pasos */
 .carga{max-width:1240px}
 .carga .cab{margin-bottom:52px}
@@ -318,20 +324,6 @@ img,svg{display:block}
 .dia h3{margin:18px 0 0;font-size:19px;letter-spacing:-.02em;color:var(--teal-oscuro)}
 .dia p{margin:8px 0 0;font-size:15.5px;line-height:1.5;color:var(--tinta-suave)}
 
-/* caso real */
-.caso-in{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
-.caso-txt h2{margin-top:0}
-.ficha{max-width:420px;margin:0 auto;border-radius:26px;overflow:hidden;background:#fff;box-shadow:var(--sombra-alta),0 0 0 1px rgba(18,58,63,.05)}
-.ficha-cab{display:flex;align-items:center;gap:14px;padding:22px 24px;background:#4E6B3A;color:#fff}
-.ficha-av{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.18);font-weight:700}
-.ficha-cab b{display:block;font-size:17px}
-.ficha-cab small{display:block;font-size:13.5px;opacity:.8;margin-top:2px}
-.ficha-datos{margin:0;padding:8px 24px}
-.ficha-datos div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--linea)}
-.ficha-datos dt{font-size:14.5px;color:var(--tinta-suave)}
-.ficha-datos dd{margin:0;font-size:14.5px;font-weight:700;text-align:right}
-.ficha-pie{display:flex;align-items:center;gap:8px;margin:0;padding:16px 24px 22px;font-size:14.5px;font-weight:700;color:var(--ok)}
-.ficha-pie svg{width:20px;height:20px;padding:3px;border-radius:50%;background:var(--ok-fondo);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
 /* planes: alojamientos y usuarios */
 .plan-precio{display:flex;align-items:baseline;gap:6px}
@@ -445,7 +437,6 @@ img,svg{display:block}
   .cpaso-caja{min-height:0}
   .cz-zona{min-height:220px}
   .dias{grid-template-columns:1fr 1fr}
-  .caso-in{grid-template-columns:1fr;gap:40px}
 }
 @media (max-width:640px){
   .portada h1 br,.bloque h2 br,.cierre h2 br{display:none}
@@ -460,7 +451,6 @@ img,svg{display:block}
   .dia p{margin-top:4px;font-size:15px}
   .empezar{flex-direction:column;align-items:stretch;max-width:300px}
   .carga-nota{text-align:left}
-  .ficha-datos dd{font-size:14px}
 }
 
 /* ======================================================================
