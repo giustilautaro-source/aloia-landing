@@ -17,20 +17,11 @@
   $$('[data-fecha-larga]').forEach(function (el) { var d = mas(+el.dataset.fechaLarga); el.textContent = d.getDate() + ' de ' + MESES[d.getMonth()]; });
   $$('[data-mes]').forEach(function (el) { var m = MESES[hoy.getMonth()]; el.textContent = m.charAt(0).toUpperCase() + m.slice(1); });
   $$('[data-anio]').forEach(function (el) { el.textContent = hoy.getFullYear(); });
-  // la ocupación: 30 noches, 16 ocupadas
-  $$('.ocupa-noches').forEach(function (el) { for (var i = 0; i < 30; i++) el.appendChild(document.createElement('i')); });
+  // la ocupación: las noches del mes en curso, 16 ocupadas
+  var nochesMes = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 0).getDate();
+  $$('.ocupa-noches').forEach(function (el) { for (var i = 0; i < nochesMes; i++) el.appendChild(document.createElement('i')); });
+  $$('[data-ocupacion]').forEach(function (el) { el.textContent = Math.round(16 / nochesMes * 100); });
 
-  var fmt = function (n) { return n.toLocaleString('es-AR'); };
-  function contar(el, ms) {
-    var to = +el.dataset.cuenta; ms = +(el.dataset.ms || ms || 1300);
-    if (quieto) { el.textContent = fmt(to); return; }
-    var t0 = performance.now();
-    (function tick(t) {
-      var k = Math.min(1, (t - t0) / ms);
-      el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - k, 3))));
-      if (k < 1) requestAnimationFrame(tick);
-    })(t0);
-  }
   function seguido(pasos) {   // [[ms, fn], ...] uno atrás del otro
     if (quieto) { pasos.forEach(function (p) { p[1](); }); return; }
     var t = 0; pasos.forEach(function (p) { t += p[0]; setTimeout(p[1], t); });
@@ -40,7 +31,7 @@
     reserva: function (el) {
       var li = $$('.renglones li', el);
       seguido(li.map(function (x) { return [380, function () { x.classList.add('ver'); }]; })
-        .concat([[300, function () { contar(el.querySelector('[data-cuenta]'), 900); }], [1300, function () { el.classList.add('listo'); }]]));
+        .concat([[1300, function () { el.classList.add('listo'); }]]));
     },
     avisos: function (el) {
       var it = $$('.aviso-it', el);
@@ -51,7 +42,6 @@
     },
     finanzas: function (el) {
       el.classList.add('vivo');
-      $$('[data-cuenta]', el).forEach(function (x) { contar(x); });
       var noches = $$('.ocupa-noches i', el);
       var ocup = [1, 2, 3, 7, 8, 9, 12, 13, 14, 19, 20, 21, 22, 26, 27, 28]; // 16 de 30
       seguido(ocup.map(function (n) { return [70, function () { noches[n].classList.add('on'); }]; }));

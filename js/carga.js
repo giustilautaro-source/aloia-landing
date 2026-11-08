@@ -15,7 +15,17 @@
   var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   var hoy = new Date(); hoy.setHours(12, 0, 0, 0);
   var sem = caja.querySelector('[data-semana-de]');
-  var llega = +sem.dataset.semanaDe;
+  // Pablo llega el mismo día que en la MacBook de la portada (misma cuenta que js/demo.js)
+  var finMes = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 0).getDate();
+  var quedan = finMes - hoy.getDate();
+  var llega = quedan >= 10 ? 6 : Math.max(6, quedan + 3);
+  var corta = function (n) {
+    var f = new Date(hoy); f.setDate(f.getDate() + n);
+    return ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'][f.getDay()] + ' ' + f.getDate() + ' de ' + MESES[f.getMonth()].slice(0, 3);
+  };
+  var fechas = caja.querySelectorAll('[data-fecha]');
+  if (fechas[0]) fechas[0].textContent = corta(llega);
+  if (fechas[1]) fechas[1].textContent = corta(llega + 4);
   var desde = new Date(hoy); desde.setDate(desde.getDate() + llega - 2);
   var mes = caja.querySelector('[data-mes-de]');
   var dLlega = new Date(hoy); dLlega.setDate(dLlega.getDate() + llega);
