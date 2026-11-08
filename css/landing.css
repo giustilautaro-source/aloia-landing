@@ -425,7 +425,10 @@ img,svg{display:block}
 .ap-sem span{text-align:center;font-size:12px;font-weight:600;color:var(--tinta-suave)}
 .ap-grilla{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
 .dd{position:relative;height:56px;border-radius:12px;background:var(--hoja);padding:6px 10px;overflow:hidden;color:var(--tinta)}
-.dd.otro .num{opacity:.45}
+.dd.vacio{background:transparent}
+.sem6 .dd{height:47px}
+.sem6 .dd .nm{bottom:4px}
+.sem4 .dd{height:64px}
 .dd .num{font-size:14px;font-weight:700}
 .dd .nm{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:12.5px;font-weight:600}
 .dd .libre{font-weight:500;color:var(--tinta-tenue);font-size:12px}

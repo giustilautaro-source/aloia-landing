@@ -22,14 +22,27 @@
   var corta = function (d) { return DIAS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' de ' + MESES[d.getMonth()].slice(0, 3); };
   var cap = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
 
-  // Reservas de ejemplo: [nombre, desde (días desde hoy), noches]
-  var RES = [['Diego', -5, 3], ['Martina', 1, 3], ['Lucía', 6, 3], ['Sofía', 20, 3]];
-  var NUEVA = ['Pablo', 13, 4];
+  // ---------- qué mes se muestra ----------
+  // Como en la app: el mes en curso, del 1 al último día (los días de antes del 1 quedan en blanco).
+  // Si faltan menos de 10 días para que termine el mes, se muestra el que viene, así la reserva
+  // nueva siempre entra en el calendario.
+  var finMes = function (y, m) { return new Date(y, m + 1, 0).getDate(); };
+  var quedan = finMes(hoy.getFullYear(), hoy.getMonth()) - hoy.getDate();
+  var esteMes = quedan >= 10;
+  var ver = new Date(hoy.getFullYear(), hoy.getMonth() + (esteMes ? 0 : 1), 1, 12);
 
-  // La grilla: 5 semanas, desde el lunes de la semana pasada
-  var lunes = mas(-((hoy.getDay() + 6) % 7) - 7);
+  // Reservas de ejemplo: [nombre, desde (días desde hoy), noches]. Martina llega mañana.
+  var arranque = esteMes ? 6 : Math.max(6, quedan + 3);   // cuándo entra la reserva nueva
+  var NUEVA = ['Pablo', arranque, 4];
+  var RES = [['Camila', -13, 4], ['Diego', -5, 3], ['Martina', 1, 3], ['Lucía', arranque + 6, 3], ['Sofía', arranque + 12, 3], ['Andrés', arranque + 17, 4]];
+
+  // La grilla: las semanas del mes, de lunes a domingo
+  var hueco = (ver.getDay() + 6) % 7, nDias = finMes(ver.getFullYear(), ver.getMonth());
   var dias = [];
-  for (var i = 0; i < 35; i++) { var d = new Date(lunes); d.setDate(lunes.getDate() + i); dias.push(d); }
+  for (var i = 0; i < hueco; i++) dias.push(null);
+  for (i = 1; i <= nDias; i++) dias.push(new Date(ver.getFullYear(), ver.getMonth(), i, 12));
+  while (dias.length % 7) dias.push(null);
+  var semanas = dias.length / 7;
   var desdeHoy = function (d) { return Math.round((d - hoy) / 864e5); };
   function estado(d, lista) {
     var n = desdeHoy(d);
@@ -40,6 +53,13 @@
     for (k = 0; k < lista.length; k++) if (n === lista[k][1] + lista[k][2]) return { tipo: 'sale', nombre: lista[k][0], pasada: n < 0, nueva: lista[k] === NUEVA };
     return { tipo: 'libre' };
   }
+  // cuántas reservas tienen alguna noche en el mes que se ve
+  function enElMes(r) {
+    for (var k = 0; k < r[2]; k++) { var d = mas(r[1] + k); if (d.getMonth() === ver.getMonth() && d.getFullYear() === ver.getFullYear()) return true; }
+    return false;
+  }
+  var cuantas = RES.filter(enElMes).length;
+  var textoMes = function (n) { return (esteMes ? 'en curso' : 'por venir') + ' · ' + n + (n === 1 ? ' reserva' : ' reservas'); };
 
   // ---------- íconos del menú (los mismos trazos que la app) ----------
   var IC = {
@@ -59,8 +79,9 @@
   var MENU = [['Inicio', 'inicio'], ['Calendario', 'calendario'], ['Reservas', 'reservas'], ['Reseñas', 'resenas'], ['Respuestas', 'respuestas'], ['Finanzas', 'finanzas'], ['Reportes', 'reportes']];
 
   // ---------- el calendario ----------
-  var mes = cap(MESES[hoy.getMonth()]) + ' ' + hoy.getFullYear();
+  var mes = cap(MESES[ver.getMonth()]) + ' ' + ver.getFullYear();
   function celda(d) {
+    if (!d) return '<div class="dd vacio"></div>';
     var e = estado(d, RES.concat([NUEVA]));
     var cls = 'dd', nm = '';
     if (mismoDia(d, hoy)) cls += ' hoy';
@@ -70,8 +91,7 @@
     if (e.nueva) cls += ' nueva';
     if (e.tipo === 'libre' && desdeHoy(d) >= 0) nm = '<span class="libre">Disponible</span>';
     if (e.tipo === 'sale' && !e.pasada) nm += '<span class="libre abajo">Disponible</span>';
-    var otroMes = d.getMonth() !== hoy.getMonth() ? ' otro' : '';
-    return '<div class="' + cls + otroMes + '"><span class="num">' + d.getDate() + '</span><span class="nm">' + nm + '</span></div>';
+    return '<div class="' + cls + '"><span class="num">' + d.getDate() + '</span><span class="nm">' + nm + '</span></div>';
   }
 
   // ---------- la app ----------
@@ -90,7 +110,7 @@
           '<span class="ap-btn" id="d-nueva">+ Nueva reserva</span></div>' +
         '<div class="ap-hoy"><div class="ap-hoy-top"><span class="ap-pill">● Cabaña libre</span><b>Libre 1 noche más</b></div>' +
           '<div class="ap-hoy-pie"><span><small>Próximo ingreso</small> <b>Martina Sosa</b> · mañana · 3 noches <i class="ap-tag">Señada</i></span><span class="ap-btn-sec">Enviar voucher</span></div></div>' +
-        '<div class="ap-cal"><div class="ap-cal-tit"><b>' + mes + '</b><small>en curso · 5 reservas</small></div>' +
+        '<div class="ap-cal sem' + semanas + '"><div class="ap-cal-tit"><b>' + mes + '</b><small id="d-cuantas">' + textoMes(cuantas) + '</small></div>' +
           '<div class="ap-sem">' + ['LU', 'MA', 'MI', 'JU', 'VI', 'SÁ', 'DO'].map(function (s) { return '<span>' + s + '</span>'; }).join('') + '</div>' +
           '<div class="ap-grilla">' + dias.map(celda).join('') + '</div></div>' +
       '</section>' +
@@ -150,6 +170,7 @@
   }
   var nuevas = function () { return ap.querySelectorAll('.dd.nueva'); };
   function mostrarNueva(si, escalonado) {
+    $('d-cuantas').textContent = textoMes(cuantas + (si ? 1 : 0));
     nuevas().forEach(function (c, i) { setTimeout(function () { c.classList.toggle('ver', si); }, escalonado ? i * 170 : 0); });
   }
 
