@@ -241,6 +241,11 @@ img,svg{display:block}
 .tarjeta-ic svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tarjeta h3{margin:20px 0 0;font-size:21px;letter-spacing:-.02em;color:var(--teal-oscuro)}
 .tarjeta p{margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--tinta-suave)}
+.tarjeta .tamano{display:inline-block;margin:20px 0 0;padding:4px 12px;border-radius:999px;background:var(--hoja);color:var(--teal);font-size:13px;font-weight:800;line-height:1.4}
+.tarjeta .tamano + h3{margin-top:10px}
+.sirve{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:34px}
+.sirve-t{font-size:14px;font-weight:800;color:var(--tinta-suave);margin-right:4px}
+.chip-tipo{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--linea);color:var(--teal-oscuro);font-size:15px;font-weight:700}
 
 /* precios (los mismos planes que oryx) */
 .precios .lead{max-width:560px;margin-left:auto;margin-right:auto}
