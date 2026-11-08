@@ -13,6 +13,25 @@
   var alBajar = function () { nav && nav.classList.toggle('con-borde', scrollY > 8); };
   addEventListener('scroll', alBajar, { passive: true }); alBajar();
 
+  // botón fijo en el celular: aparece cuando ya pasaste los botones de la
+  // portada y se va cuando llegás al cierre (que ya tiene el suyo)
+  var cta = document.querySelector('.cta-movil');
+  var btns = document.querySelector('.portada-btns');
+  var cierre = document.querySelector('.cierre');
+  if (cta && btns && cierre) {
+    var verCta = function () {
+      var pasoPortada = btns.getBoundingClientRect().bottom < 0;
+      var enCierre = cierre.getBoundingClientRect().top < innerHeight;
+      var mostrar = pasoPortada && !enCierre;
+      cta.classList.toggle('ver', mostrar);
+      cta.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
+      cta.querySelector('a').tabIndex = mostrar ? 0 : -1;
+    };
+    addEventListener('scroll', verCta, { passive: true });
+    addEventListener('resize', verCta);
+    verCta();
+  }
+
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !window.IntersectionObserver) {
     root.removeAttribute('data-motion');
     return;

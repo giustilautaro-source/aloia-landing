@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#09848F">
-<title>aloia. · Tus alojamientos, en orden</title>
-<meta name="description" content="Reservas, calendario, cobros, reseñas y números de tus cabañas y departamentos temporarios, en un solo lugar. Desde la compu o el celular.">
+<title>aloia. · Menos tiempo administrando, más tiempo para tus huéspedes</title>
+<meta name="description" content="Reservas, calendario, cobros y mensajes a tus huéspedes en un solo lugar. Para cabañas, departamentos temporarios y complejos. Probala 30 días gratis, sin tarjeta.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +21,7 @@
     <a class="marca" href="#" aria-label="aloia, by launa"><span class="wordmark">aloia<i>.</i></span><span class="by">by launa</span></a>
     <nav class="nav-links" aria-label="Secciones">
       <a href="#como-funciona">Cómo funciona</a>
+      <a href="#beneficios">Beneficios</a>
       <a href="#precios">Precios</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
@@ -37,11 +38,18 @@
   <section class="portada">
     <div class="portada-txt">
       <p class="sobre entra">Para cabañas, deptos, hosterías y glamping</p>
-      <h1 class="entra" style="--d:60ms">Tus alojamientos<b class="pt">,</b><br>en orden<i class="pt">.</i></h1>
-      <p class="bajada entra" style="--d:120ms">Reservas, calendario, cobros, reseñas y números de tus alojamientos, en un solo lugar. Desde la compu o el celular.</p>
+      <h1 class="entra" style="--d:60ms">Menos tiempo administrando<b class="pt">.</b><br><span>Más tiempo para tus huéspedes<b class="pt">.</b></span></h1>
+      <p class="bajada entra" style="--d:120ms">Reservas, calendario, cobros y mensajes a tus huéspedes, en un solo lugar. Desde la compu o el celular.</p>
       <div class="portada-btns entra" style="--d:180ms">
-        <a class="btn" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis</a>
-        <a class="btn btn-sec" href="#como-funciona">Ver cómo funciona</a>
+        <a class="btn btn-grande" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 30 días</a>
+        <a class="btn btn-sec btn-grande" href="#como-funciona">Ver cómo funciona</a>
+      </div>
+      <div class="entra" style="--d:220ms">
+        <ul class="confianza">
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Sin tarjeta de crédito</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Configuración guiada</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Soporte por WhatsApp</li>
+        </ul>
       </div>
     </div>
 
@@ -63,7 +71,7 @@
       </div>
       <div class="globo g2" aria-hidden="true">
         <span class="globo-ic ic-ok"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg></span>
-        <span><b>Pago recibido</b><small>Seña de USD 150 · Mercado Pago</small></span>
+        <span><b>Pago recibido</b><small>Seña de USD 120 · Martina Sosa</small></span>
       </div>
       <div class="globo g3" aria-hidden="true">
         <span class="globo-ic ic-violeta"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
@@ -76,29 +84,70 @@
     </div>
   </section>
 
-  <!-- FRASE -->
-  <section class="frase" data-reveal>
-    <p>Chau cuaderno<b class="pt">.</b><br><span>Chau planilla<b class="pt">.</b></span></p>
-    <p class="frase-sub">Todo lo de tus alojamientos, en un solo lugar. Y la app te dice qué hacer cada día.</p>
+  <!-- CARGA AUTOMÁTICA: el diferencial -->
+  <section class="bloque carga" id="como-funciona">
+    <div class="cab" data-reveal>
+      <p class="ceja">Carga automática de reservas</p>
+      <h2>Subís la reserva<b class="pt">.</b><br><span>aloia completa el resto<b class="pt">.</b></span></h2>
+      <p class="lead">Con el PDF de Booking o una captura de Booking o Airbnb, aloia lee los datos y arma la reserva. Vos revisás y guardás.</p>
+    </div>
+    <div class="carga-pasos" data-carga data-reveal>
+      <div class="cpaso" data-paso="1">
+        <p class="cpaso-num"><b>1</b>Subís el PDF o la captura</p>
+        <div class="cpaso-caja">
+          <div class="cz-zona">
+            <span class="cz-ic"><svg viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5"/><path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15"/></svg></span>
+            <b>Soltá acá la reserva</b>
+            <small>PDF o captura de pantalla</small>
+          </div>
+          <div class="cz-archivo"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span>reserva-booking.pdf</span><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i></div>
+        </div>
+      </div>
+      <span class="cflecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <div class="cpaso" data-paso="2">
+        <p class="cpaso-num"><b>2</b>Se completan los datos</p>
+        <div class="cpaso-caja cz-form">
+          <div class="cz-campo"><span>Huésped</span><b>Pablo Giménez</b></div>
+          <div class="cz-dos">
+            <div class="cz-campo"><span>Llega</span><b data-fecha="9">—</b></div>
+            <div class="cz-campo"><span>Se va</span><b data-fecha="13">—</b></div>
+          </div>
+          <div class="cz-dos">
+            <div class="cz-campo"><span>Total · 4 noches</span><b>USD 480</b></div>
+            <div class="cz-campo"><span>Comisión Booking</span><b>USD 72</b></div>
+          </div>
+          <div class="cz-campo"><span>Teléfono</span><b>+54 9 351 555 0404</b></div>
+        </div>
+      </div>
+      <span class="cflecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <div class="cpaso" data-paso="3">
+        <p class="cpaso-num"><b>3</b>Queda en el calendario</p>
+        <div class="cpaso-caja">
+          <p class="cz-mes" data-mes-de="9"></p>
+          <div class="cz-semana" data-semana-de="9"></div>
+          <div class="cz-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Reserva guardada</b><small>Pablo Giménez · 4 noches</small></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="carga-nota" data-reveal>No tenés que conectar tus cuentas de Booking ni de Airbnb: subís el archivo y listo. Las reservas directas las cargás en un minuto.</p>
   </section>
 
-  <!-- LO QUE HACE -->
-  <section class="bloque" id="como-funciona">
+  <!-- TRES BENEFICIOS -->
+  <section class="bloque" id="beneficios">
     <div class="cab" data-reveal>
-      <p class="ceja">Cómo funciona</p>
-      <h2>Menos tiempo con el celular en la mano<b class="pt">.</b><br>Más tiempo para tus huéspedes<b class="pt">.</b></h2>
+      <p class="ceja">Lo que ganás</p>
+      <h2>Reservas<b class="pt">,</b> huéspedes y plata<b class="pt">,</b><br>bajo control<b class="pt">.</b></h2>
     </div>
 
-    <!-- 1. reservas -->
     <div class="fila">
       <div class="fila-txt" data-reveal>
-        <span class="num-paso">1</span>
-        <h3>Las reservas se cargan solas</h3>
-        <p>Subís el PDF de Booking o la captura de Airbnb y la reserva se completa sola: huésped, fechas, precio y comisión. Las directas las cargás en un minuto.</p>
+        <span class="fila-ceja">Reservas</span>
+        <h3>Sabés quién llega<b class="pt">,</b> quién se va y qué falta cobrar<b class="pt">.</b></h3>
+        <p>Booking, Airbnb y directas en un mismo calendario. Cada reserva con su seña, su saldo y cómo pagó.</p>
         <ul class="tildes">
-          <li>Booking, Airbnb y directas en el mismo calendario</li>
-          <li>Seña, saldo y cómo pagó, siempre a mano</li>
-          <li>El voucher listo para mandar por WhatsApp</li>
+          <li>Señas y saldos pendientes, siempre a mano</li>
+          <li>Cobros en pesos y dólares, y link de Mercado Pago</li>
+          <li>El voucher listo para mandar</li>
         </ul>
       </div>
       <div class="fila-viva" data-reveal style="--d:120ms">
@@ -119,115 +168,20 @@
       </div>
     </div>
 
-    <!-- 2. avisos -->
     <div class="fila al-reves">
       <div class="fila-txt" data-reveal>
-        <span class="num-paso">2</span>
-        <h3>Cada día, lo que tenés que mandar</h3>
-        <p>Desde una semana antes del check-in, aloia te avisa qué mandarle a cada huésped: el pedido de pago y registro, el voucher, la ubicación y las normas. Con el mensaje ya escrito, para mandarlo en un toque.</p>
+        <span class="fila-ceja">Huéspedes</span>
+        <h3>A cada huésped le llega lo que tiene que llegarle<b class="pt">,</b> a tiempo<b class="pt">.</b></h3>
+        <p>aloia te avisa qué mandar cada día, con el mensaje ya escrito. Lo mandás por WhatsApp en un toque, con tu nombre y tu logo.</p>
         <ul class="tildes">
-          <li>Un aviso en el celular con lo del día</li>
-          <li>Cada aviso se va solo cuando lo resolvés</li>
-          <li>Nadie se queda sin su voucher ni sin la ubicación</li>
+          <li><b>Una semana antes:</b> el pedido de pago y el registro</li>
+          <li><b>Cuando paga:</b> el voucher de la reserva</li>
+          <li><b>El día antes:</b> horario, ubicación y normas</li>
+          <li><b>Cuando se va:</b> el aviso de salida y el pedido de reseña</li>
         </ul>
       </div>
-      <div class="fila-viva" data-reveal style="--d:120ms">
-        <div class="viva avisos" data-viva="avisos">
-          <div class="viva-cab">
-            <p class="viva-tit">Avisos de hoy</p>
-            <span class="chip-ej">Ejemplo</span>
-          </div>
-          <div class="aviso-it">
-            <span class="aviso-quien"><b>Martina</b> llega mañana</span>
-            <span class="aviso-que">Preguntale a qué hora llega y mandale la ubicación y las normas</span>
-            <span class="aviso-btn"><i class="antes">Mandar mensaje</i><i class="despues">Hecho ✓</i></span>
-          </div>
-          <div class="aviso-it">
-            <span class="aviso-quien"><b>Lucía</b> llega en 6 días</span>
-            <span class="aviso-que">Mandale el voucher</span>
-            <span class="aviso-btn"><i class="antes">Enviar voucher</i><i class="despues">Hecho ✓</i></span>
-          </div>
-          <div class="aviso-it">
-            <span class="aviso-quien"><b>Sofía</b> llega en una semana</span>
-            <span class="aviso-que">Mandale el pedido de pago y registro de huéspedes</span>
-            <span class="aviso-btn"><i class="antes">Mandar el pedido</i><i class="despues">Hecho ✓</i></span>
-          </div>
-          <p class="avisos-fin">Listo por hoy 🎉</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3. finanzas -->
-    <div class="fila">
-      <div class="fila-txt" data-reveal>
-        <span class="num-paso">3</span>
-        <h3>Los números del mes, sin hacer cuentas</h3>
-        <p>Lo reservado, lo cobrado, lo que falta cobrar, las comisiones de cada plataforma y lo que te queda. Mes por mes, en dólares y en pesos.</p>
-        <ul class="tildes">
-          <li>Si administrás para otros dueños: tu fee y lo que le queda a cada uno</li>
-          <li>Las facturas de Booking y por quién factura cada reserva</li>
-          <li>La ocupación de cada mes, para saber cómo vas</li>
-        </ul>
-      </div>
-      <div class="fila-viva" data-reveal style="--d:120ms">
-        <div class="viva finanzas" data-viva="finanzas">
-          <div class="viva-cab">
-            <div><p class="viva-tit">Finanzas · <span data-mes></span></p><p class="viva-sub">5 reservas · 16 noches</p></div>
-            <span class="chip-ej">Ejemplo</span>
-          </div>
-          <div class="barra-fila"><div class="barra-txt"><span>Reservado</span><b>USD <span data-cuenta="1845">0</span></b></div><div class="barra"><i style="--w:100%"></i></div></div>
-          <div class="barra-fila"><div class="barra-txt"><span>Comisiones de Booking y Airbnb</span><b class="gris">− USD <span data-cuenta="136">0</span></b></div><div class="barra"><i class="b-gris" style="--w:7.4%"></i></div></div>
-          <div class="queda"><span>Te queda</span><b>USD <span data-cuenta="1709" data-ms="1800">0</span></b></div>
-          <div class="ocupa">
-            <div class="ocupa-txt"><span>Ocupación</span><b><span data-cuenta="53">0</span>%</b></div>
-            <div class="ocupa-noches"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 4. respuestas y reseñas -->
-    <div class="fila al-reves">
-      <div class="fila-txt" data-reveal>
-        <span class="num-paso">4</span>
-        <h3>Respuestas listas y reseñas al día</h3>
-        <p>Pegás la consulta del huésped y aloia te arma la respuesta con tus horarios, tus normas y tus precios. Vos la revisás y la mandás. Y te recuerda a quién pedirle la reseña cuando se va.</p>
-        <ul class="tildes">
-          <li>Sirve para WhatsApp, Booking y Airbnb</li>
-          <li>Tus respuestas armadas, para copiar y pegar</li>
-          <li>Las reseñas pedidas, las que llegaron y las que faltan</li>
-        </ul>
-      </div>
-      <div class="fila-viva" data-reveal style="--d:120ms">
-        <div class="viva respuesta" data-viva="respuesta">
-          <div class="viva-cab">
-            <p class="viva-tit">Responder</p>
-            <span class="chip-ej">Ejemplo</span>
-          </div>
-          <p class="viva-ceja">La consulta</p>
-          <div class="consulta">Hola! Tienen lugar para 4 personas del 20 al 23? Cuánto sale? 😊</div>
-          <div class="generar"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span class="antes">Generar respuesta</span><span class="durante">Escribiendo…</span><span class="despues">Respuesta lista</span></div>
-          <div class="respuesta-txt" data-escribe="¡Hola! Sí, tenemos la cabaña libre esas 3 noches para 4 personas 🏔️ El total es de USD 360 y se reserva con una seña del 30%. ¿Querés que te pase los datos para transferir?"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DEL LADO DEL HUÉSPED -->
-  <section class="bloque huesped" id="huesped">
-    <div class="huesped-in">
-      <div class="huesped-txt" data-reveal>
-        <p class="ceja">Del lado del huésped</p>
-        <h2>A tu huésped le llega todo por WhatsApp<b class="pt">.</b></h2>
-        <p class="lead">Con tu nombre, tu logo y tus datos. Ordenado, a tiempo y sin que tengas que escribir lo mismo cada vez.</p>
-        <ol class="pasos">
-          <li><b>Una semana antes</b><span>El pedido de pago y el registro de huéspedes, con tus datos para transferir o el link de pago de Mercado Pago.</span></li>
-          <li><b>Cuando paga</b><span>El voucher de la reserva, con las fechas, los horarios y el detalle del pago.</span></li>
-          <li><b>El día antes</b><span>A qué hora llegan, la ubicación y las normas de la casa.</span></li>
-          <li><b>Cuando se van</b><span>El aviso de salida y, después, el pedido de la reseña.</span></li>
-        </ol>
-      </div>
-      <div class="huesped-cel" data-reveal style="--d:150ms">
+      <div class="fila-viva fila-cel" data-reveal style="--d:120ms">
+        <div class="huesped-cel">
         <div class="cel" data-viva="chat" aria-hidden="true">
           <div class="cel-isla"></div>
           <div class="wa-cab">
@@ -258,76 +212,117 @@
           <span class="globo-ic ic-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
           <span><b>Voucher enviado</b><small>Se anotó en la reserva</small></span>
         </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fila">
+      <div class="fila-txt" data-reveal>
+        <span class="fila-ceja">Finanzas</span>
+        <h3>Ingresos<b class="pt">,</b> comisiones y ocupación<b class="pt">,</b> sin hacer cuentas<b class="pt">.</b></h3>
+        <p>Lo reservado, lo cobrado, lo que falta cobrar y lo que te queda después de las comisiones. Mes por mes.</p>
+        <ul class="tildes">
+          <li>Las comisiones de cada plataforma, separadas</li>
+          <li>La ocupación del mes, para saber cómo vas</li>
+          <li>Si administrás para otros: tu fee y lo de cada dueño</li>
+        </ul>
+      </div>
+      <div class="fila-viva" data-reveal style="--d:120ms">
+        <div class="viva finanzas" data-viva="finanzas">
+          <div class="viva-cab">
+            <div><p class="viva-tit">Finanzas · <span data-mes></span></p><p class="viva-sub">5 reservas · 16 noches</p></div>
+            <span class="chip-ej">Ejemplo</span>
+          </div>
+          <div class="barra-fila"><div class="barra-txt"><span>Reservado</span><b>USD <span data-cuenta="1845">0</span></b></div><div class="barra"><i style="--w:100%"></i></div></div>
+          <div class="barra-fila"><div class="barra-txt"><span>Comisiones de Booking y Airbnb</span><b class="gris">− USD <span data-cuenta="136">0</span></b></div><div class="barra"><i class="b-gris" style="--w:7.4%"></i></div></div>
+          <div class="queda"><span>Te queda</span><b>USD <span data-cuenta="1709" data-ms="1800">0</span></b></div>
+          <div class="ocupa">
+            <div class="ocupa-txt"><span>Ocupación</span><b><span data-cuenta="53">0</span>%</b></div>
+            <div class="ocupa-noches"></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- PARA QUIÉN -->
-  <section class="bloque" id="para-quien">
+  <!-- EL DÍA A DÍA -->
+  <section class="bloque dia-a-dia" id="dia-a-dia">
     <div class="cab" data-reveal>
-      <p class="ceja">Para quién es</p>
-      <h2>Uno solo o un complejo entero<b class="pt">.</b><br>Se arma a tu medida<b class="pt">.</b></h2>
-      <p class="lead">Al empezar contás qué tenés y cuántos son, y aloia te muestra solo lo que usás.</p>
+      <p class="ceja">El día a día</p>
+      <h2>Dejá el cuaderno y la planilla<b class="pt">.</b></h2>
+      <p class="lead">Las preguntas de todos los días, contestadas en la app. Y todo guardado en la nube: si se rompe el celular, entrás desde otro.</p>
     </div>
-    <div class="tarjetas3">
-      <div class="tarjeta" data-reveal>
-        <span class="tarjeta-ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
-        <p class="tamano">1 alojamiento</p>
-        <h3>Tenés uno</h3>
-        <p>Tu cabaña, tu casa o tu depto. Ves qué noches quedan libres, quién llega y qué falta cobrar, sin cuaderno.</p>
-      </div>
-      <div class="tarjeta" data-reveal style="--d:100ms">
-        <span class="tarjeta-ic"><svg viewBox="0 0 24 24"><path d="M2 12l5-4 5 4"/><path d="M3.5 11v8h7v-8"/><path d="M12 9l5-4 5 4"/><path d="M13.5 8v11h7V8"/><path d="M2 19h20"/></svg></span>
-        <p class="tamano">De 2 a 15</p>
-        <h3>Tenés un complejo</h3>
-        <p>Varias cabañas, aparts o habitaciones en un mismo lugar. El calendario de todas juntas y lo que dejó cada una.</p>
-      </div>
-      <div class="tarjeta" data-reveal style="--d:200ms">
-        <span class="tarjeta-ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.5c1.6.6 2.7 2.1 3 4.5"/></svg></span>
-        <p class="tamano">Más de 15 o de varios dueños</p>
-        <h3>Administrás para otros</h3>
-        <p>Alojamientos de distintos dueños, en distintos lugares. Tu fee, las comisiones y lo que le queda a cada dueño, mes por mes.</p>
-      </div>
+    <div class="dias">
+      <div class="dia" data-reveal><span class="dia-ic"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg></span><h3>¿Quién llega hoy?</h3><p>Al entrar ves quién llega, quién se va y cuándo queda libre.</p></div>
+      <div class="dia" data-reveal style="--d:80ms"><span class="dia-ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg></span><h3>¿Pagó la seña?</h3><p>Cada reserva muestra lo que pagó, cómo pagó y cuánto falta.</p></div>
+      <div class="dia" data-reveal style="--d:160ms"><span class="dia-ic"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/></svg></span><h3>¿Qué le tengo que mandar?</h3><p>Un aviso por día con lo que va a cada huésped, ya escrito.</p></div>
+      <div class="dia" data-reveal><span class="dia-ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><h3>¿Está libre ese finde?</h3><p>Todos tus alojamientos en un calendario, con lo ocupado y lo libre.</p></div>
+      <div class="dia" data-reveal style="--d:80ms"><span class="dia-ic"><svg viewBox="0 0 24 24"><path d="M4 19V10M10 19V5M16 19v-6M22 19H2"/></svg></span><h3>¿Cuánto me quedó este mes?</h3><p>Ingresos, comisiones y ocupación, sin abrir la calculadora.</p></div>
+      <div class="dia" data-reveal style="--d:160ms"><span class="dia-ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>¿Qué le respondo?</h3><p>Pegás la consulta y aloia arma la respuesta con tus precios y tus normas.</p></div>
     </div>
-    <div class="sirve" data-reveal>
-      <span class="sirve-t">Sirve para</span>
-      <span class="chip-tipo">Cabañas y casas</span>
-      <span class="chip-tipo">Departamentos temporarios</span>
-      <span class="chip-tipo">Hosterías y B&amp;B</span>
-      <span class="chip-tipo">Glamping</span>
+  </section>
+
+  <!-- CASO REAL: MADRE TIERRA -->
+  <section class="bloque caso" id="madre-tierra">
+    <div class="caso-in">
+      <div class="caso-txt" data-reveal>
+        <p class="ceja">Hecha en un alojamiento real</p>
+        <h2>aloia nació en Madre&nbsp;Tierra<b class="pt">.</b></h2>
+        <p class="lead">Madre Tierra es un refugio de montaña para dos, frente a la cordillera, en Uspallata, Mendoza. Es un proyecto familiar, y aloia se armó ahí, resolviendo su día a día.</p>
+        <ul class="tildes">
+          <li>Las reservas de Booking y las directas, en un solo calendario</li>
+          <li>El pedido de pago antes del check-in, porque allá todo se cobra por adelantado</li>
+          <li>El voucher, la ubicación y las normas, a tiempo y por WhatsApp</li>
+        </ul>
+      </div>
+      <div class="caso-ficha" data-reveal style="--d:120ms">
+        <div class="ficha">
+          <div class="ficha-cab"><span class="ficha-av">MT</span><span><b>Madre Tierra Corazón Cristal</b><small>Uspallata, Mendoza</small></span></div>
+          <dl class="ficha-datos">
+            <div><dt>Tipo</dt><dd>Refugio de montaña</dd></div>
+            <div><dt>Huéspedes</dt><dd>Para dos, una reserva a la vez</dd></div>
+            <div><dt>Reservas</dt><dd>Booking y directas</dd></div>
+            <div><dt>Cobro</dt><dd>Todo antes del check-in</dd></div>
+          </dl>
+          <p class="ficha-pie"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Usa aloia todos los días</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- PRECIOS (los mismos que oryx) -->
   <section class="bloque precios" id="precios">
     <div class="cab" data-reveal>
-      <p class="ceja">Precios</p>
-      <h2>30 días gratis<b class="pt">.</b><br>Después<b class="pt">,</b> menos que una noche de alojamiento<b class="pt">.</b></h2>
-      <p class="lead">Sin tarjeta para empezar. Precio final. Lo dejás cuando quieras (no creemos que quieras).</p>
+      <p class="ceja">Planes y precios</p>
+      <h2>30 días gratis<b class="pt">.</b><br><span>Sin tarjeta de crédito<b class="pt">.</b></span></h2>
+      <p class="lead">Después, un precio fijo por mes en pesos argentinos. Precio final. Lo dejás cuando quieras.</p>
     </div>
     <div class="planes">
       <article class="plan-c" data-reveal>
         <h3>Básico</h3>
-        <p class="plan-quien">Si manejás tu alojamiento solo</p>
-        <p class="plan-precio"><b>$ 39.900</b></p>
-        <p class="plan-por">por mes · 1 usuario</p>
+        <p class="plan-quien">Tenés un alojamiento y lo manejás vos.</p>
+        <p class="plan-precio"><b>$ 39.900</b><span>/ mes</span></p>
+        <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>1 alojamiento</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>1 usuario</b></li></ul>
+        <p class="plan-inc">Incluye:</p>
         <ul class="tildes"><li>Reservas, calendario y huéspedes</li><li>Carga de reservas desde el PDF o la captura</li><li>Avisos del día y mensajes por WhatsApp</li><li>Voucher con tu logo y tus datos</li><li>Cobros en pesos y dólares, y link de Mercado Pago</li><li>Respuestas, reseñas y finanzas</li></ul>
-        <a class="btn btn-sec" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Empezar prueba gratis</a>
+        <a class="btn btn-sec" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 30 días</a>
       </article>
       <article class="plan-c destacado" data-reveal style="--d:110ms">
         <div class="plan-top"><h3>Negocio</h3><span class="recomendado">Recomendado</span></div>
-        <p class="plan-quien">Complejos con equipo y quienes administran para otros</p>
-        <p class="plan-precio"><b>$ 69.900</b></p>
-        <p class="plan-por">por mes · Hasta 5 usuarios</p>
-        <ul class="tildes"><li>Todo lo del Básico</li><li>Hasta 5 usuarios, cada uno con sus permisos</li><li>Tu fee y lo que le queda a cada dueño</li><li>Por quién factura cada reserva</li></ul>
-        <a class="btn" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Empezar prueba gratis</a>
+        <p class="plan-quien">Tenés un complejo o varios alojamientos, y alguien que te ayuda.</p>
+        <p class="plan-precio"><b>$ 69.900</b><span>/ mes</span></p>
+        <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>Hasta 15 alojamientos</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>Hasta 5 usuarios</b></li></ul>
+        <p class="plan-inc">Todo lo del Básico, y además:</p>
+        <ul class="tildes"><li>Todos tus alojamientos en un calendario</li><li>Lo que dejó cada alojamiento, mes por mes</li><li>Cada usuario con sus permisos: administrar, cargar o solo consultar</li><li>Tu fee y lo que le queda a cada dueño</li><li>Por quién factura cada reserva</li></ul>
+        <a class="btn" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 30 días</a>
       </article>
       <article class="plan-c" data-reveal style="--d:220ms">
         <h3>Empresa</h3>
-        <p class="plan-quien">Inmobiliarias, administradoras, muchas propiedades</p>
+        <p class="plan-quien">Administrás para otros dueños o tenés más de 15.</p>
         <p class="plan-precio"><b>A cotizar</b></p>
-        <p class="plan-por">Según el tamaño de tu empresa · Los usuarios que necesites</p>
-        <ul class="tildes"><li>Todo lo del plan Negocio</li><li>Ajustes a medida</li><li>Implementación y capacitación</li><li>Una persona de soporte asignada</li></ul>
+        <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>Más de 15 alojamientos</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>Los usuarios que necesites</b></li></ul>
+        <p class="plan-inc">Todo lo del Negocio, y además:</p>
+        <ul class="tildes"><li>Ajustes a medida</li><li>Implementación y capacitación de tu equipo</li><li>Una persona de soporte asignada</li></ul>
         <a class="btn btn-sec" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20el%20plan%20Empresa%20de%20aloia." target="_blank" rel="noopener"><svg class="ic-wa" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/></svg>Hablemos</a>
       </article>
     </div>
@@ -352,6 +347,14 @@
       <details>
         <summary>¿Cuánto dura la prueba gratis?</summary>
         <p>30 días, con todo incluido y sin poner tarjeta. Te ayudamos a cargar tu alojamiento para que la pruebes con tus reservas de verdad.</p>
+      </details>
+      <details>
+        <summary>¿Cómo empiezo?</summary>
+        <p>Nos escribís por WhatsApp, te dejamos la cuenta lista y cargamos juntos tu alojamiento y tu primera reserva. Desde ahí, ya la usás con tus reservas de verdad.</p>
+      </details>
+      <details>
+        <summary>¿Se conecta sola con Booking o Airbnb?</summary>
+        <p>Todavía no. Subís el PDF de la reserva o una captura, y aloia completa los datos por vos en unos segundos. No hace falta darle tus contraseñas de Booking ni de Airbnb.</p>
       </details>
       <details>
         <summary>¿Sirve si recibo reservas por Booking y Airbnb?</summary>
@@ -388,9 +391,18 @@
   <section class="cierre" id="probar">
     <div class="cierre-in" data-reveal>
       <span class="wordmark cierre-marca">aloia<i>.</i></span>
-      <h2>Tus alojamientos<b class="pt">,</b> en orden<b class="pt">.</b><br><span>Desde hoy.</span></h2>
-      <p>Probala 30 días gratis con tu alojamiento y fijate cuánto tiempo te ahorra.</p>
-      <a class="btn btn-grande" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis</a>
+      <h2>Probala 30 días gratis<b class="pt">.</b><br><span>Con tus reservas de verdad<b class="pt">.</b></span></h2>
+      <ol class="empezar">
+        <li><b>1</b>Nos escribís por WhatsApp</li>
+        <li><b>2</b>Te dejamos la cuenta lista</li>
+        <li><b>3</b>Subís tu primera reserva</li>
+      </ol>
+      <a class="btn btn-grande" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 30 días</a>
+      <ul class="confianza">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Sin tarjeta de crédito</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Configuración guiada</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Soporte por WhatsApp</li>
+      </ul>
     </div>
   </section>
 
@@ -401,6 +413,7 @@
     <a class="marca" href="#"><span class="wordmark">aloia<i>.</i></span><span class="by">by launa</span></a>
     <nav class="pie-links" aria-label="Pie">
       <a href="#como-funciona">Cómo funciona</a>
+      <a href="#beneficios">Beneficios</a>
       <a href="#precios">Precios</a>
       <a href="#preguntas">Preguntas</a>
       <a href="https://aloia-app.vercel.app">Entrar</a>
@@ -409,8 +422,14 @@
   </div>
 </footer>
 
+<!-- botón fijo abajo en el celular -->
+<div class="cta-movil" aria-hidden="true">
+  <a class="btn" href="https://wa.me/5491159958378?text=Hola!%20Quiero%20probar%20aloia%2030%20d%C3%ADas%20gratis." target="_blank" rel="noopener" tabindex="-1">Probar gratis 30 días</a>
+</div>
+
 <script src="js/demo.js"></script>
 <script src="js/vivas.js"></script>
+<script src="js/carga.js"></script>
 <script src="js/landing.js"></script>
 </body>
 </html>
