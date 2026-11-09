@@ -54,6 +54,12 @@
         obs.disconnect();
         v.src = v.dataset.src;
         v.addEventListener('playing', function () { v.classList.add('ver'); }, { once: true });
+        // al final de cada vuelta se funde con la imagen fija, así no se nota el corte
+        v.addEventListener('timeupdate', function () {
+          if (!v.duration) return;
+          if (v.duration - v.currentTime < 0.8) v.classList.add('fundido');
+          else if (v.currentTime < 0.6) v.classList.remove('fundido');
+        });
         var p = v.play(); if (p && p.catch) p.catch(function () {});
       }, { rootMargin: '200px 0px' }).observe(v);
     });
