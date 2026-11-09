@@ -54,7 +54,7 @@
     </div>
 
     <div class="escena" data-reveal style="--d:240ms">
-      <img class="escena-foto" src="https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?auto=format&rect=0,0,4224,2701&fit=crop&q=70&w=1600&h=900" srcset="https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?auto=format&rect=0,0,4224,2701&fit=crop&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?auto=format&rect=0,0,4224,2701&fit=crop&q=70&w=1200&h=675 1200w, https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?auto=format&rect=0,0,4224,2701&fit=crop&q=70&w=1600&h=900 1600w, https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?auto=format&rect=0,0,4224,2701&fit=crop&q=70&w=2200&h=1237 2200w" sizes="(max-width: 640px) 100vw, 1240px" width="1600" height="900" alt="" fetchpriority="low" decoding="async">
+      <img class="escena-foto" src="https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1600&h=900" srcset="https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1200&h=675 1200w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1600&h=900 1600w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=2200&h=1237 2200w" sizes="(max-width: 640px) 100vw, 1240px" width="1600" height="900" alt="" fetchpriority="low" decoding="async">
       <!-- la MacBook, dibujada con HTML; adentro, la app "en vivo" (la arma js/demo.js) -->
       <div class="mac" aria-hidden="true">
         <div class="mac-tapa">
@@ -151,7 +151,7 @@
     </div>
     <div class="ganas">
       <figure class="ganas-foto" data-reveal>
-        <img src="https://images.unsplash.com/photo-1773332585754-f1436987743b?auto=format&fit=crop&w=900&q=70&h=1000" srcset="https://images.unsplash.com/photo-1773332585754-f1436987743b?auto=format&fit=crop&w=600&q=70&h=666 600w, https://images.unsplash.com/photo-1773332585754-f1436987743b?auto=format&fit=crop&w=900&q=70&h=1000 900w, https://images.unsplash.com/photo-1773332585754-f1436987743b?auto=format&fit=crop&w=1200&q=70&h=1333 1200w" sizes="(max-width: 960px) 100vw, 520px" width="900" height="1000" alt="Una persona administra su alojamiento desde la notebook, en la mesa del desayuno" loading="lazy" decoding="async">
+        <img class="ganas-grande" src="https://images.unsplash.com/photo-1761839256545-4268b03606c0?auto=format&fit=crop&w=900&h=750&q=70" srcset="https://images.unsplash.com/photo-1761839256545-4268b03606c0?auto=format&fit=crop&w=600&h=500&q=70 600w, https://images.unsplash.com/photo-1761839256545-4268b03606c0?auto=format&fit=crop&w=900&h=750&q=70 900w, https://images.unsplash.com/photo-1761839256545-4268b03606c0?auto=format&fit=crop&w=1200&h=1000&q=70 1200w" sizes="(max-width: 960px) 100vw, 520px" width="900" height="750" alt="Una anfitriona abre la puerta y recibe a dos huéspedes que llegan sonriendo" loading="lazy" decoding="async">
       </figure>
       <ul class="ganas-lista" data-reveal style="--d:120ms">
           <li><span class="ben-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span><b>Ahorrás tiempo</b><small>Las reservas se cargan solas y los mensajes ya están escritos.</small></span></li>
@@ -215,16 +215,31 @@
             <p class="wa-dia">Hoy</p>
             <div class="wa-msj wa-voucher">
               <div class="vch">
-                <div class="vch-cab"><b>Madre Tierra Corazón Cristal</b><small>Uspallata, Mendoza</small></div>
-                <div class="vch-cuerpo">
-                  <span class="vch-estado">Reserva confirmada</span>
-                  <b class="vch-nombre">Martina Sosa</b>
-                  <div class="vch-fechas"><span><small>CHECK-IN</small><b data-fecha-larga="1">—</b></span><i>3 noches</i><span><small>CHECK-OUT</small><b data-fecha-larga="4">—</b></span></div>
+                <div class="vch-cab">
+                  <span class="vch-logo">MT</span>
+                  <span class="vch-neg"><b>Madre Tierra Corazón Cristal</b><small>Uspallata, Mendoza</small></span>
+                  <span class="vch-num"><small>Comprobante</small><b>Nº 0142</b></span>
                 </div>
+                <div class="vch-cuerpo">
+                  <span class="vch-estado"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Reserva confirmada</span>
+                  <b class="vch-nombre">Martina Sosa</b>
+                  <span class="vch-sub">4 huéspedes · Directa</span>
+                  <div class="vch-fechas">
+                    <span><small>Check-in</small><b data-dia-mes="1">—</b><em data-dia-semana="1">—</em></span>
+                    <i>3 noches</i>
+                    <span><small>Check-out</small><b data-dia-mes="4">—</b><em data-dia-semana="4">—</em></span>
+                  </div>
+                  <div class="vch-pago">
+                    <div><span>Total de la estadía</span><b>USD 360</b></div>
+                    <div><span>Seña recibida</span><b>USD 120</b></div>
+                    <div class="vch-saldo"><span>Saldo pendiente</span><b>USD 240</b></div>
+                  </div>
+                </div>
+                <div class="vch-pie">Reserva gestionada con <b>aloia<i>.</i></b></div>
               </div>
               <span class="wa-hora">10:02 ✓✓</span>
             </div>
-            <div class="wa-msj">Hola Martina, cómo estás? Te escribimos de Madre Tierra 🏔️<br><br>Ya está todo listo para recibirlos mañana. Nos cuentan más o menos a qué hora van a llegar? El check-in es entre las 15 y las 20 h.<br><br>Les dejamos la ubicación:<br>• maps.app.goo.gl/…<span class="wa-hora">10:03 ✓✓</span></div>
+            <div class="wa-msj">Hola Martina! Ya está todo listo para recibirlos mañana 🏔️ ¿A qué hora llegan más o menos? El check-in es de 15 a 20&nbsp;h.<br>Ubicación: maps.app.goo.gl/…<span class="wa-hora">10:03 ✓✓</span></div>
             <div class="wa-msj suyo">Hola!! Llegamos tipo 17 h 🙌 Gracias!<span class="wa-hora">10:15</span></div>
             <div class="wa-escribe"><i></i><i></i><i></i></div>
           </div>
@@ -276,11 +291,11 @@
     </div>
     <div class="tipos">
       <figure class="tipo" data-reveal style="--d:0ms">
-        <img src="https://images.unsplash.com/photo-1731512820066-b6345f362ce3?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1731512820066-b6345f362ce3?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1731512820066-b6345f362ce3?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1731512820066-b6345f362ce3?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="Una cabaña de madera en un prado, frente a las montañas" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1782846484501-d4b1c5b57953?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1782846484501-d4b1c5b57953?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1782846484501-d4b1c5b57953?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1782846484501-d4b1c5b57953?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="El living de una cabaña de madera con un ventanal al bosque" loading="lazy" decoding="async">
         <figcaption><b>Cabañas y casas</b><span>Una cabaña o un complejo entero.</span></figcaption>
       </figure>
       <figure class="tipo" data-reveal style="--d:80ms">
-        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="El living luminoso de un departamento" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="El living luminoso de un departamento moderno" loading="lazy" decoding="async">
         <figcaption><b>Departamentos temporarios</b><span>Entradas y salidas seguidas, sin perder el hilo.</span></figcaption>
       </figure>
       <figure class="tipo" data-reveal style="--d:160ms">
@@ -288,7 +303,7 @@
         <figcaption><b>Hosterías y B&B</b><span>Varias habitaciones y un solo calendario.</span></figcaption>
       </figure>
       <figure class="tipo" data-reveal style="--d:240ms">
-        <img src="https://images.unsplash.com/photo-1641569618527-68e26db76db0?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1641569618527-68e26db76db0?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1641569618527-68e26db76db0?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1641569618527-68e26db76db0?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="Un domo de glamping en una ladera verde" loading="lazy" decoding="async">
+        <img src="https://images.unsplash.com/photo-1782297154878-760efaf985f4?auto=format&fit=crop&w=700&q=70&h=875" srcset="https://images.unsplash.com/photo-1782297154878-760efaf985f4?auto=format&fit=crop&w=400&q=70&h=500 400w, https://images.unsplash.com/photo-1782297154878-760efaf985f4?auto=format&fit=crop&w=700&q=70&h=875 700w, https://images.unsplash.com/photo-1782297154878-760efaf985f4?auto=format&fit=crop&w=1000&q=70&h=1250 1000w" sizes="(max-width: 640px) 80vw, (max-width: 960px) 45vw, 280px" width="700" height="875" alt="Cabañas en forma de A iluminadas en un bosque nevado" loading="lazy" decoding="async">
         <figcaption><b>Glamping</b><span>Domos, carpas y refugios en la naturaleza.</span></figcaption>
       </figure>
     </div>
@@ -394,6 +409,8 @@
   <!-- CIERRE -->
   <section class="cierre" id="probar">
     <div class="cierre-in" data-reveal>
+      <img class="cierre-foto" src="https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1200&h=800" srcset="https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=800&h=533 800w, https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1200&h=800 1200w, https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1600&h=1066 1600w" sizes="(max-width: 860px) 100vw, 420px" width="1200" height="800" alt="Una mujer administra sus reservas desde la notebook, tranquila y con un café" loading="lazy" decoding="async">
+      <div class="cierre-txt">
       <span class="wordmark cierre-marca">aloia<i>.</i></span>
       <h2>Probala 30 días gratis<b class="pt">.</b><br><span>Con tus reservas de verdad<b class="pt">.</b></span></h2>
       <ol class="empezar">
@@ -407,6 +424,7 @@
         <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Configuración guiada</li>
         <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Soporte incluido</li>
       </ul>
+      </div>
     </div>
   </section>
 

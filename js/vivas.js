@@ -15,6 +15,8 @@
   var mas = function (n) { var d = new Date(hoy); d.setDate(d.getDate() + n); return d; };
   $$('[data-fecha]').forEach(function (el) { var d = mas(+el.dataset.fecha); el.textContent = DIAS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' de ' + MESES[d.getMonth()].slice(0, 3); });
   $$('[data-fecha-larga]').forEach(function (el) { var d = mas(+el.dataset.fechaLarga); el.textContent = d.getDate() + ' de ' + MESES[d.getMonth()]; });
+  $$('[data-dia-mes]').forEach(function (el) { var d = mas(+el.dataset.diaMes); el.textContent = d.getDate() + ' ' + MESES[d.getMonth()].slice(0, 3); });
+  $$('[data-dia-semana]').forEach(function (el) { el.textContent = DIAS[mas(+el.dataset.diaSemana).getDay()]; });
   $$('[data-mes]').forEach(function (el) { var m = MESES[hoy.getMonth()]; el.textContent = m.charAt(0).toUpperCase() + m.slice(1); });
   $$('[data-anio]').forEach(function (el) { el.textContent = hoy.getFullYear(); });
   // la ocupación: las noches del mes en curso, 16 ocupadas
