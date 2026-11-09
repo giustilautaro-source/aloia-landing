@@ -8,6 +8,33 @@
   window.__aloiaMotion = true;
   var root = document.documentElement;
 
+  // los botones que llevan a otra parte de la página bajan suave pero no dejan "#..." en la
+  // dirección; así, si la persona refresca, no vuelve a saltar a esa parte
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var destino = id ? document.getElementById(id) : document.body;
+    if (!destino) return;
+    e.preventDefault();
+    if (id) destino.scrollIntoView({ block: 'start' }); else scrollTo(0, 0);
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  });
+  // al refrescar, la página arranca siempre desde arriba
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  var nav0 = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (nav0 && nav0.type === 'reload') {
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    var toco = false;
+    ['click', 'wheel', 'touchstart', 'keydown'].forEach(function (ev) {
+      addEventListener(ev, function () { toco = true; }, { once: true, passive: true });
+    });
+    var arriba = function () { if (!toco) window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); };
+    arriba();
+    if (document.readyState === 'complete') setTimeout(arriba, 0);
+    else addEventListener('load', function () { setTimeout(arriba, 0); }, { once: true });
+  }
+
   // la barra de arriba muestra su línea cuando ya bajaste un poco
   var nav = document.querySelector('.nav');
   var alBajar = function () { nav && nav.classList.toggle('con-borde', scrollY > 8); };
