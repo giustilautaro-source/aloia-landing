@@ -59,13 +59,14 @@
     verCta();
   }
 
-  // video de la portada (detrás de la MacBook): solo en compu, si no se pidió menos movimiento
-  // ni ahorro de datos. Mientras carga, y en el celular, se ve la foto fija del mismo lugar.
+  // video de la portada (detrás de la MacBook), si no se pidió menos movimiento ni ahorro de
+  // datos. En el celular va una versión más liviana. Mientras carga se ve la foto fija.
   var video = document.querySelector('.escena-video');
   var conDatos = !(navigator.connection && navigator.connection.saveData);
-  if (video && conDatos && matchMedia('(min-width: 861px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (video && conDatos && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var arrancar = function () {
-      video.src = video.dataset.src;
+      var movil = !matchMedia('(min-width: 861px)').matches;
+      video.src = (movil && video.dataset.srcMovil) || video.dataset.src;
       video.addEventListener('playing', function () { video.classList.add('ver'); }, { once: true });
       var p = video.play(); if (p && p.catch) p.catch(function () {});
     };
