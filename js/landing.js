@@ -45,16 +45,18 @@
     if (document.readyState === 'complete') arrancar(); else addEventListener('load', arrancar, { once: true });
   }
 
-  // video del cierre (persona con la notebook): liviano, arranca recién cuando se ve
-  var vCierre = document.querySelector('.cierre-video');
-  if (vCierre && conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    new IntersectionObserver(function (e, obs) {
-      if (!e[0].isIntersecting) return;
-      obs.disconnect();
-      vCierre.src = vCierre.dataset.src;
-      vCierre.addEventListener('playing', function () { vCierre.classList.add('ver'); }, { once: true });
-      var p = vCierre.play(); if (p && p.catch) p.catch(function () {});
-    }, { rootMargin: '200px 0px' }).observe(vCierre);
+  // videos livianos (anfitriona recibiendo en "Lo que ganás" y persona con la notebook en el cierre):
+  // arrancan recién cuando se ven
+  if (conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.ganas-video, .cierre-video').forEach(function (v) {
+      new IntersectionObserver(function (e, obs) {
+        if (!e[0].isIntersecting) return;
+        obs.disconnect();
+        v.src = v.dataset.src;
+        v.addEventListener('playing', function () { v.classList.add('ver'); }, { once: true });
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      }, { rootMargin: '200px 0px' }).observe(v);
+    });
   }
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !window.IntersectionObserver) {
