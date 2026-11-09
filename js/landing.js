@@ -45,23 +45,25 @@
     if (document.readyState === 'complete') arrancar(); else addEventListener('load', arrancar, { once: true });
   }
 
-  // videos livianos (anfitriona recibiendo en "Lo que ganás" y persona con la notebook en el cierre):
-  // arrancan recién cuando se ven
+  // video del cierre (persona con la notebook): arranca cuando se ve, se reproduce una vez
+  // y queda quieto en la sonrisa. Si la persona se va y vuelve, arranca de nuevo.
   if (conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.ganas-video, .cierre-video').forEach(function (v) {
-      new IntersectionObserver(function (e, obs) {
-        if (!e[0].isIntersecting) return;
-        obs.disconnect();
-        v.src = v.dataset.src;
-        v.addEventListener('playing', function () { v.classList.add('ver'); }, { once: true });
-        // al final de cada vuelta se funde con la imagen fija, así no se nota el corte
-        v.addEventListener('timeupdate', function () {
-          if (!v.duration) return;
-          if (v.duration - v.currentTime < 0.8) v.classList.add('fundido');
-          else if (v.currentTime < 0.6) v.classList.remove('fundido');
-        });
-        var p = v.play(); if (p && p.catch) p.catch(function () {});
-      }, { rootMargin: '200px 0px' }).observe(v);
+    document.querySelectorAll('.cierre-video').forEach(function (v) {
+      var cargado = false;
+      new IntersectionObserver(function (e) {
+        if (e[0].isIntersecting) {
+          if (!cargado) {
+            cargado = true;
+            v.src = v.dataset.src;
+            v.addEventListener('playing', function () { v.classList.add('ver'); }, { once: true });
+          }
+          var p = v.play(); if (p && p.catch) p.catch(function () {});
+        } else if (cargado) {
+          // fuera de pantalla vuelve al principio, así al regresar arranca de cero sin salto
+          v.pause();
+          v.currentTime = 0;
+        }
+      }, { threshold: .35 }).observe(v);
     });
   }
 

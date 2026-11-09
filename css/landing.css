@@ -279,7 +279,6 @@ img,svg{display:block}
 .cierre-foto,.cierre-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .cierre-video{opacity:0;transition:opacity .6s ease}
 .cierre-video.ver{opacity:1}
-.cierre-video.ver.fundido{opacity:0}
 .cierre-txt>p{margin:18px auto 30px;max-width:520px;font-size:18px;line-height:1.55;color:var(--tinta-suave)}
 .cierre h2 span{color:var(--teal)}
 .cierre-in>p{margin:18px auto 30px;max-width:520px;font-size:18px;line-height:1.55;color:var(--tinta-suave)}
