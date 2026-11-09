@@ -293,15 +293,19 @@ img,svg{display:block}
 .pie-copy{margin:0 0 0 auto;font-size:14px;color:var(--tinta-tenue)}
 
 /* confianza: sin tarjeta · configuración guiada · soporte */
-.conecta{margin:22px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:14px;color:var(--tinta-suave)}
-.conecta p{margin:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 12px}
-.conecta-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 22px;margin:0 4px}
-.conecta-logos img{display:block;width:auto}
-.conecta-logos .lg-booking{height:16px}
-.conecta-logos .lg-airbnb{height:21px}
-.conecta-logos .lg-despegar{height:24px}
-.conecta-pago{gap:8px!important}
-.conecta-pago img{width:auto;height:30px}
+/* conexiones: calendarios y pagos */
+.integra{padding:40px 24px 16px}
+.integra-in{max-width:1000px;margin:0 auto;display:flex;justify-content:center;align-items:stretch;gap:44px;padding:30px 44px;border-radius:28px;background:#fff;border:1px solid var(--linea);box-shadow:0 10px 30px rgba(18,58,63,.06)}
+.integra-col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.integra-tit{margin:0;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
+.integra-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 30px;min-height:38px}
+.integra-logos img{display:block;width:auto}
+.integra-logos .lg-booking{height:20px}
+.integra-logos .lg-airbnb{height:26px}
+.integra-logos .lg-despegar{height:29px}
+.integra-logos .lg-mp{height:36px}
+.integra-mas{font-size:14.5px;color:var(--tinta-suave);white-space:nowrap}
+.integra-sep{width:1px;background:var(--linea)}
 .confianza{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
 .confianza li{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
 .confianza svg{width:17px;height:17px;padding:2px;border-radius:50%;background:var(--ok-fondo);color:var(--ok);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -549,11 +553,15 @@ img,svg{display:block}
   .portada h1 span,.bloque h2 span,.cierre h2 span{display:block}
   .portada-btns{margin-top:26px}
   .confianza{gap:8px 14px}
-  .conecta{font-size:13.5px}
-  .conecta-logos{gap:16px;flex-wrap:nowrap}
-  .conecta-logos .lg-booking{height:13px}
-  .conecta-logos .lg-airbnb{height:17px}
-  .conecta-logos .lg-despegar{height:20px}
+  .integra{padding:24px 10px 6px}
+  .integra-in{flex-direction:column;align-items:center;gap:20px;padding:24px 16px;border-radius:24px}
+  .integra-sep{width:100%;height:1px}
+  .integra-logos{gap:12px 14px;flex-wrap:nowrap}
+  .integra-logos .lg-booking{height:15px}
+  .integra-logos .lg-airbnb{height:20px}
+  .integra-logos .lg-despegar{height:23px}
+  .integra-logos .lg-mp{height:32px}
+  .integra-mas,.integra-tit{font-size:13.5px}
 
   .confianza li{font-size:13.5px}
   .empezar{flex-direction:column;align-items:stretch;max-width:300px}
