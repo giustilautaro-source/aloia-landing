@@ -54,7 +54,8 @@
     </div>
 
     <div class="escena" data-reveal style="--d:240ms">
-      <img class="escena-foto" src="https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1600&h=900" srcset="https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=800&h=450 800w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1200&h=675 1200w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=1600&h=900 1600w, https://images.unsplash.com/photo-1781865523063-bd8b81c3da49?auto=format&fit=crop&q=70&w=2200&h=1237 2200w" sizes="(max-width: 640px) 100vw, 1240px" width="1600" height="900" alt="" fetchpriority="low" decoding="async">
+      <img class="escena-foto" src="media/portada.jpg" width="1280" height="720" alt="" fetchpriority="low" decoding="async">
+      <video class="escena-foto escena-video" muted loop playsinline preload="none" aria-hidden="true" data-src="media/portada.mp4"></video>
       <!-- la MacBook, dibujada con HTML; adentro, la app "en vivo" (la arma js/demo.js) -->
       <div class="mac" aria-hidden="true">
         <div class="mac-tapa">
@@ -85,15 +86,6 @@
         <span><b>Nueva reseña</b><small class="estrellas">★★★★★</small></span>
       </div>
     </div>
-  </section>
-
-  <!-- CLIENTES (solo nombres reales, sin logos) -->
-  <section class="clientes" data-reveal>
-    <p>Ya lo usan alojamientos como</p>
-    <ul>
-      <li>Madre Tierra</li>
-      <li>Intiyan</li>
-    </ul>
   </section>
 
   <!-- CARGA AUTOMÁTICA: el diferencial -->
@@ -318,6 +310,19 @@
     </div>
   </section>
 
+  <!-- OPINIONES (solo frases reales y aprobadas por cada cliente) -->
+  <section class="bloque opiniones" id="opiniones">
+    <figure class="cita" data-reveal>
+      <p class="ceja">Lo que dicen quienes la usan</p>
+      <svg class="cita-ic" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9.7 6.6 2.4 19.8 0l2 5.6C14.5 7.4 10.9 11.4 10.6 18H20v18zm27 0V22C27 9.7 33.6 2.4 46.8 0l2 5.6c-7.3 1.8-10.9 5.8-11.2 12.4H47v18z"/></svg>
+      <blockquote>Antes llevaba las reservas y los pagos por separado, y a veces se me complicaba organizar todo. Con aloia tengo el calendario, los huéspedes y los cobros en un solo lugar. Me simplificó mucho el día&nbsp;a&nbsp;día.</blockquote>
+      <figcaption>
+        <span class="cita-av">P</span>
+        <span><b>Patricia</b><small>Madre Tierra · Uspallata, Mendoza</small></span>
+      </figcaption>
+    </figure>
+  </section>
+
   <!-- PRECIOS (los mismos que oryx) -->
   <section class="bloque precios panel" id="precios">
     <div class="cab" data-reveal>
@@ -418,7 +423,10 @@
   <!-- CIERRE -->
   <section class="cierre" id="probar">
     <div class="cierre-in" data-reveal>
-      <img class="cierre-foto" src="https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1200&h=800" srcset="https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=800&h=533 800w, https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1200&h=800 1200w, https://images.unsplash.com/photo-1758521541230-c04d8dc35df1?auto=format&fit=crop&q=70&w=1600&h=1066 1600w" sizes="(max-width: 860px) 100vw, 420px" width="1200" height="800" alt="Una mujer administra sus reservas desde la notebook, tranquila y con un café" loading="lazy" decoding="async">
+      <div class="cierre-media">
+        <img class="cierre-foto" src="media/cierre.jpg" width="1366" height="720" alt="Una mujer sonríe mientras administra sus reservas desde la notebook, en el living de su casa" loading="lazy" decoding="async">
+        <video class="cierre-video" muted loop playsinline preload="none" aria-hidden="true" data-src="media/cierre.mp4"></video>
+      </div>
       <div class="cierre-txt">
       <span class="wordmark cierre-marca">aloia<i>.</i></span>
       <h2>Probala 30 días gratis<b class="pt">.</b><br><span>Con tus reservas de verdad<b class="pt">.</b></span></h2>

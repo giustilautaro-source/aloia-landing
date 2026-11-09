@@ -275,7 +275,10 @@ img,svg{display:block}
 .cierre{padding:20px 24px 72px}
 .cierre-in{max-width:1080px;margin:0 auto;text-align:center;padding:28px 40px 28px 28px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center;border-radius:40px;background:radial-gradient(700px 300px at 50% 0%,#fff,transparent 70%),linear-gradient(135deg,var(--lavanda),#F2EDFC)}
 .cierre-marca{display:inline-block;font-size:34px;margin-bottom:18px}
-.cierre-foto{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;object-position:56% 50%;border-radius:28px;box-shadow:var(--sombra-alta)}
+.cierre-media{position:relative;height:100%;min-height:420px;border-radius:28px;overflow:hidden;box-shadow:var(--sombra-alta)}
+.cierre-foto,.cierre-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.cierre-video{opacity:0;transition:opacity .8s ease}
+.cierre-video.ver{opacity:1}
 .cierre-txt>p{margin:18px auto 30px;max-width:520px;font-size:18px;line-height:1.55;color:var(--tinta-suave)}
 .cierre h2 span{color:var(--teal)}
 .cierre-in>p{margin:18px auto 30px;max-width:520px;font-size:18px;line-height:1.55;color:var(--tinta-suave)}
@@ -294,11 +297,6 @@ img,svg{display:block}
 .confianza li{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
 .confianza svg{width:17px;height:17px;padding:2px;border-radius:50%;background:var(--ok-fondo);color:var(--ok);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
-/* clientes: nombres reales, sin logos */
-.clientes{max-width:1180px;margin:0 auto;padding:28px 24px 16px;text-align:center}
-.clientes p{margin:0;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-tenue)}
-.clientes ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 56px}
-.clientes li{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.03em;color:var(--tinta-suave)}
 
 /* carga automática: 3 pasos */
 .carga{max-width:1240px}
@@ -378,6 +376,8 @@ img,svg{display:block}
 /* portada: la foto detrás de la MacBook */
 .escena-foto{position:absolute;z-index:0;left:-70px;right:-70px;top:22%;bottom:-48px;width:calc(100% + 140px);height:calc(78% + 48px);object-fit:cover;object-position:50% 55%;border-radius:36px;
   box-shadow:inset 0 0 0 1px rgba(18,58,63,.06)}
+.escena-video{opacity:0;transition:opacity 1s ease}
+.escena-video.ver{opacity:1}
 .escena .mac{z-index:1}
 .escena .globo{z-index:3}
 .ic-play{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
@@ -409,10 +409,24 @@ img,svg{display:block}
 .panel .incluido{background:#fff;border-color:var(--linea)}
 .carga.panel{max-width:1240px}
 
+/* opiniones de clientes */
+.opiniones{padding-top:24px;padding-bottom:36px}
+.cita{position:relative;max-width:880px;margin:0 auto;padding:44px 56px 40px;border-radius:32px;background:#fff;border:1px solid var(--linea);box-shadow:var(--sombra-alta);text-align:center}
+.cita .ceja{margin-bottom:18px}
+.cita-ic{display:block;width:40px;height:30px;margin:0 auto 16px;fill:var(--teal-medio)}
+.cita blockquote{margin:0;font-size:clamp(19px,2.3vw,26px);line-height:1.45;font-weight:600;letter-spacing:-.02em;color:var(--teal-oscuro)}
+.cita figcaption{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:26px;text-align:left}
+.cita-av{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-oscuro));color:#fff;font-weight:800;font-size:18px}
+.cita figcaption b{display:block;font-size:16px;color:var(--tinta)}
+.cita figcaption small{display:block;font-size:14px;color:var(--tinta-suave)}
+
 /* botón fijo abajo, solo en el celular */
 .cta-movil{display:none}
 @media (max-width:640px){
   .solo-compu{display:none!important}
+  .opiniones{padding-top:16px;padding-bottom:24px}
+  .cita{padding:30px 20px 28px;border-radius:24px}
+  .cita-ic{width:32px;height:24px;margin-bottom:12px}
   #beneficios .fila{gap:22px}
   #beneficios .fila-txt p{margin-top:10px}
   .huesped-cel .iphone{zoom:.88}
@@ -512,7 +526,7 @@ img,svg{display:block}
 
 @media (max-width:860px){
   .cierre-in{grid-template-columns:1fr;gap:28px}
-  .cierre-foto{min-height:0;height:auto;aspect-ratio:16/10}
+  .cierre-media{min-height:0;height:auto;aspect-ratio:16/10}
 }
 @media (max-width:960px){
   .ganas{grid-template-columns:1fr;gap:28px}
@@ -534,7 +548,7 @@ img,svg{display:block}
   .escena-foto{left:-16px;right:-16px;width:calc(100% + 32px);top:18%;bottom:auto;height:82%;border-radius:24px}
   .ganas-lista li{padding:16px 18px}
   .cierre-in{padding:20px 16px 44px}
-  .cierre-foto{border-radius:20px}
+  .cierre-media{border-radius:20px}
   .ganas-lista b{font-size:17.5px}
   .tipos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}
   .tipos::-webkit-scrollbar{display:none}

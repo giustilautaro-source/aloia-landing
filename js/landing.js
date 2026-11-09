@@ -32,6 +32,31 @@
     verCta();
   }
 
+  // video de la portada (detrás de la MacBook): solo en compu, si no se pidió menos movimiento
+  // ni ahorro de datos. Mientras carga, y en el celular, se ve la foto fija del mismo lugar.
+  var video = document.querySelector('.escena-video');
+  var conDatos = !(navigator.connection && navigator.connection.saveData);
+  if (video && conDatos && matchMedia('(min-width: 861px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var arrancar = function () {
+      video.src = video.dataset.src;
+      video.addEventListener('playing', function () { video.classList.add('ver'); }, { once: true });
+      var p = video.play(); if (p && p.catch) p.catch(function () {});
+    };
+    if (document.readyState === 'complete') arrancar(); else addEventListener('load', arrancar, { once: true });
+  }
+
+  // video del cierre (persona con la notebook): liviano, arranca recién cuando se ve
+  var vCierre = document.querySelector('.cierre-video');
+  if (vCierre && conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (e, obs) {
+      if (!e[0].isIntersecting) return;
+      obs.disconnect();
+      vCierre.src = vCierre.dataset.src;
+      vCierre.addEventListener('playing', function () { vCierre.classList.add('ver'); }, { once: true });
+      var p = vCierre.play(); if (p && p.catch) p.catch(function () {});
+    }, { rootMargin: '200px 0px' }).observe(vCierre);
+  }
+
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !window.IntersectionObserver) {
     root.removeAttribute('data-motion');
     return;
