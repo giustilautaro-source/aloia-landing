@@ -46,8 +46,8 @@
   }
 
   // video del cierre (persona con la notebook): arranca cuando se ve y queda en bucle.
-  // El archivo arranca en la sonrisa, la sostiene un segundo, se funde despacio con el
-  // principio y vuelve a la sonrisa: al repetirse no hay salto.
+  // Es el video entero (se ve la notebook completa al principio); el final ya viene
+  // fundido despacio con el principio, así al repetirse no hay salto ni pausa.
   if (conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.cierre-video').forEach(function (v) {
       var cargado = false;
