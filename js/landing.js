@@ -45,6 +45,10 @@
   var cta = document.querySelector('.cta-movil');
   var btns = document.querySelector('.portada-btns');
   var cierre = document.querySelector('.cierre');
+  // botón flotante de WhatsApp: aparece cuando ya pasaste los botones de la portada.
+  // En el celular no se encima con el botón fijo de abajo: sale cuando ese no está.
+  var wa = document.querySelector('.wa-flota');
+  var esCelular = matchMedia('(max-width: 640px)');
   if (cta && btns && cierre) {
     var verCta = function () {
       var pasoPortada = btns.getBoundingClientRect().bottom < 0;
@@ -53,6 +57,12 @@
       cta.classList.toggle('ver', mostrar);
       cta.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
       cta.querySelector('a').tabIndex = mostrar ? 0 : -1;
+      if (wa) {
+        var verWa = pasoPortada && !(esCelular.matches && mostrar);
+        wa.classList.toggle('ver', verWa);
+        wa.setAttribute('aria-hidden', verWa ? 'false' : 'true');
+        wa.tabIndex = verWa ? 0 : -1;
+      }
     };
     addEventListener('scroll', verCta, { passive: true });
     addEventListener('resize', verCta);
