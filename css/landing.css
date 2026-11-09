@@ -293,9 +293,17 @@ img,svg{display:block}
 .pie-copy{margin:0 0 0 auto;font-size:14px;color:var(--tinta-tenue)}
 
 /* confianza: sin tarjeta · configuración guiada · soporte */
-.conecta{margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;font-size:13.5px;color:var(--tinta-suave)}
-.conecta span{margin-right:2px}
-.conecta b{padding:5px 12px;border-radius:999px;background:#fff;border:1px solid var(--linea);color:var(--teal-oscuro);font-weight:700}
+.conecta{margin:22px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:14px;color:var(--tinta-suave)}
+.conecta p{margin:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 12px}
+.conecta-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 22px;margin:0 4px}
+.conecta-logos img{display:block;width:auto}
+.conecta-logos .lg-booking{height:16px}
+.conecta-logos .lg-airbnb{height:21px}
+.conecta-logos .lg-despegar{height:24px}
+.conecta-logos .lg-agoda{height:26px}
+.conecta-pago{gap:8px!important}
+.conecta-pago img{width:26px;height:26px}
+.conecta-pago b{color:var(--teal-oscuro)}
 .confianza{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
 .confianza li{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
 .confianza svg{width:17px;height:17px;padding:2px;border-radius:50%;background:var(--ok-fondo);color:var(--ok);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -543,6 +551,13 @@ img,svg{display:block}
   .portada h1 span,.bloque h2 span,.cierre h2 span{display:block}
   .portada-btns{margin-top:26px}
   .confianza{gap:8px 14px}
+  .conecta{font-size:13.5px}
+  .conecta-logos{gap:16px;flex-wrap:nowrap}
+  .conecta-logos .lg-booking{height:13px}
+  .conecta-logos .lg-airbnb{height:17px}
+  .conecta-logos .lg-despegar{height:20px}
+  .conecta-logos .lg-agoda{height:22px}
+  .conecta-mas{display:none}
   .confianza li{font-size:13.5px}
   .empezar{flex-direction:column;align-items:stretch;max-width:300px}
   .carga-nota{text-align:left}
