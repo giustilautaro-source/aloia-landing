@@ -45,8 +45,9 @@
     if (document.readyState === 'complete') arrancar(); else addEventListener('load', arrancar, { once: true });
   }
 
-  // video del cierre (persona con la notebook en el living): arranca cuando se ve y queda en bucle.
-  // La cámara está quieta y el final del archivo ya viene fundido con el principio, así no salta.
+  // video del cierre (persona con la notebook): arranca cuando se ve y queda en bucle.
+  // El archivo arranca en la sonrisa, la sostiene un segundo, se funde despacio con el
+  // principio y vuelve a la sonrisa: al repetirse no hay salto.
   if (conDatos && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.cierre-video').forEach(function (v) {
       var cargado = false;
@@ -59,7 +60,9 @@
           }
           var p = v.play(); if (p && p.catch) p.catch(function () {});
         } else if (cargado) {
-          v.pause(); // fuera de pantalla no gasta batería
+          // fuera de pantalla vuelve al principio, así al regresar arranca de cero sin salto
+          v.pause();
+          v.currentTime = 0;
         }
       }, { threshold: .35 }).observe(v);
     });
