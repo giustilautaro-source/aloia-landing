@@ -273,10 +273,10 @@ img,svg{display:block}
 
 /* cierre */
 .cierre{padding:20px 24px 72px}
-.cierre-in{max-width:1080px;margin:0 auto;text-align:center;padding:28px 40px 28px 28px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center;border-radius:40px;background:radial-gradient(700px 300px at 50% 0%,#fff,transparent 70%),linear-gradient(135deg,var(--lavanda),#F2EDFC)}
+.cierre-in{max-width:1080px;margin:0 auto;text-align:center;padding:24px 24px 52px;display:grid;grid-template-columns:1fr;gap:36px;align-items:center;border-radius:40px;background:radial-gradient(700px 300px at 50% 0%,#fff,transparent 70%),linear-gradient(135deg,var(--lavanda),#F2EDFC)}
 .cierre-marca{display:inline-block;font-size:34px;margin-bottom:18px}
-.cierre-media{position:relative;height:100%;min-height:420px;border-radius:28px;overflow:hidden;box-shadow:var(--sombra-alta)}
-.cierre-foto,.cierre-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.cierre-media{position:relative;width:100%;aspect-ratio:21/9;max-height:380px;border-radius:28px;overflow:hidden;box-shadow:var(--sombra-alta)}
+.cierre-foto,.cierre-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .cierre-video{opacity:0;transition:opacity .8s ease}
 .cierre-video.ver{opacity:1}
 .cierre-txt>p{margin:18px auto 30px;max-width:520px;font-size:18px;line-height:1.55;color:var(--tinta-suave)}
@@ -386,9 +386,7 @@ img,svg{display:block}
 /* lo que ganás: foto + 4 beneficios */
 .ganas{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;margin-bottom:24px}
 .ganas-foto{position:relative;margin:0}
-.ganas-grande{display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;object-position:55% 50%;border-radius:28px;box-shadow:var(--sombra-alta)}
-.ganas-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%;border-radius:28px;opacity:0;transition:opacity .8s ease}
-.ganas-video.ver{opacity:1}
+.ganas-grande{display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:28px;box-shadow:var(--sombra-alta)}
 .ganas-lista{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .ganas-lista li{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:20px;background:#fff;border:1px solid var(--linea);box-shadow:var(--sombra)}
 .ben-ic{flex:0 0 auto;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--lavanda);color:var(--teal)}
@@ -527,8 +525,7 @@ img,svg{display:block}
 }
 
 @media (max-width:860px){
-  .cierre-in{grid-template-columns:1fr;gap:28px}
-  .cierre-media{min-height:0;height:auto;aspect-ratio:16/10}
+  .cierre-media{aspect-ratio:16/10}
 }
 @media (max-width:960px){
   .ganas{grid-template-columns:1fr;gap:28px}
