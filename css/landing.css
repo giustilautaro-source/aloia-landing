@@ -161,18 +161,18 @@ img,svg{display:block}
 
 .huesped-cel{position:relative;display:flex;justify-content:center}
 /* el celular dibujado */
-/* el iPhone: marco de titanio, bisel negro, botones, isla, barra de estado y rayita de inicio (sin logos) */
-.iphone{position:relative;padding:3px;border-radius:64px;
+/* el iPhone 18 Pro Max con sus proporciones reales (78 x 163,4 mm; pantalla 6,9" 1320x2868): marco, bisel, botones, isla, barra de estado y rayita de inicio, sin logos */
+.iphone{position:relative;padding:3px;border-radius:53px;
   background:linear-gradient(150deg,#c9cbcf 0%,#76787d 22%,#e2e3e6 48%,#6a6c71 74%,#b4b6ba 100%);
   box-shadow:var(--sombra-alta),0 50px 80px -30px rgba(18,58,63,.45)}
-.ip-bisel{padding:11px;border-radius:61px;background:#0b0b0c;box-shadow:inset 0 0 0 1px #2c2d31}
+.ip-bisel{padding:8px;border-radius:50px;background:#0b0b0c;box-shadow:inset 0 0 0 1px #2c2d31}
 .ip-btn{position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#5d5f64,#c3c5c9 60%,#8a8c91)}
-.ip-accion{left:-3px;top:112px;height:30px}
-.ip-vol1{left:-3px;top:168px;height:56px}
-.ip-vol2{left:-3px;top:236px;height:56px}
-.ip-power{right:-3px;top:190px;height:90px}
-.cel{position:relative;width:340px;height:724px;border-radius:50px;background:#ECE5DD;overflow:hidden}
-.cel-isla{position:absolute;z-index:4;top:11px;left:50%;transform:translateX(-50%);width:104px;height:31px;border-radius:20px;background:#050506}
+.ip-accion{left:-3px;top:150px;height:34px}
+.ip-vol1{left:-3px;top:205px;height:62px}
+.ip-vol2{left:-3px;top:280px;height:62px}
+.ip-power{right:-3px;top:225px;height:100px}
+.cel{position:relative;width:338px;height:735px;border-radius:42px;background:#ECE5DD;overflow:hidden}
+.cel-isla{position:absolute;z-index:4;top:9px;left:50%;transform:translateX(-50%);width:97px;height:29px;border-radius:15px;background:#050506}
 .cel-estado{position:absolute;z-index:3;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:4px 30px 0 36px;color:#111}
 .cel-estado b{font-size:15px;font-weight:700;letter-spacing:-.01em}
 .cel-iconos{display:flex;align-items:center;gap:5px}
@@ -412,6 +412,14 @@ img,svg{display:block}
 /* botón fijo abajo, solo en el celular */
 .cta-movil{display:none}
 @media (max-width:640px){
+  .solo-compu{display:none!important}
+  #beneficios .fila{gap:22px}
+  #beneficios .fila-txt p{margin-top:10px}
+  .huesped-cel .iphone{zoom:.88}
+  .ganas{gap:20px}
+  .ganas-lista{gap:10px}
+  .ganas-lista li{gap:12px;padding:14px 16px}
+  .ben-ic{width:40px;height:40px;border-radius:12px}
   .bloque.panel{width:calc(100% - 20px);margin:12px auto;padding:44px 14px;border-radius:28px}
   .cta-movil{display:block;position:fixed;z-index:40;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);
     backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--linea);transform:translateY(110%);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
@@ -487,10 +495,6 @@ img,svg{display:block}
   .viva{padding:20px;border-radius:22px}
   .total b{font-size:28px}
   .queda b{font-size:28px}
-  .cel{width:304px;height:690px;border-radius:44px}
-  .iphone{border-radius:58px}
-  .ip-bisel{padding:10px;border-radius:55px}
-  .cel-estado{padding:4px 24px 0 30px}
   .wa-dia{display:none}
   .wa-msj{font-size:12.6px}
   .vch-nombre{font-size:17px}
