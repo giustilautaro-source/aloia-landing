@@ -300,7 +300,7 @@ img,svg{display:block}
 /* confianza: sin tarjeta · configuración guiada · soporte */
 /* conexiones: calendarios y pagos */
 .integra{padding:40px 24px 16px}
-.integra-in{max-width:1000px;margin:0 auto;display:flex;justify-content:center;align-items:stretch;gap:44px;padding:30px 44px;border-radius:28px;background:#fff;border:1px solid var(--linea);box-shadow:0 10px 30px rgba(18,58,63,.06)}
+.integra-in{max-width:1140px;margin:0 auto;display:flex;justify-content:center;align-items:stretch;gap:36px;padding:30px 40px;border-radius:28px;background:#fff;border:1px solid var(--linea);box-shadow:0 10px 30px rgba(18,58,63,.06)}
 .integra-col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
 .integra-tit{margin:0;font-size:14.5px;font-weight:600;color:var(--tinta-suave)}
 .integra-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 30px;min-height:38px}
@@ -309,6 +309,7 @@ img,svg{display:block}
 .integra-logos .lg-airbnb{height:26px}
 .integra-logos .lg-despegar{height:29px}
 .integra-logos .lg-mp{height:36px}
+.integra-logos .lg-arca{height:26px}
 .integra-mas{font-size:14.5px;color:var(--tinta-suave);white-space:nowrap}
 .integra-sep{width:1px;background:var(--linea)}
 .confianza{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
@@ -578,6 +579,7 @@ img,svg{display:block}
   .integra-logos .lg-airbnb{height:20px}
   .integra-logos .lg-despegar{height:23px}
   .integra-logos .lg-mp{height:32px}
+  .integra-logos .lg-arca{height:22px}
   .integra-mas,.integra-tit{font-size:13.5px}
 
   .confianza li{font-size:13.5px}
