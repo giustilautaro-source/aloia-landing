@@ -61,6 +61,13 @@
         })();
       }, 900);
     },
+    factura: function (el) {
+      seguido([
+        [900, function () { el.classList.add('tocando'); }],
+        [220, function () { el.classList.remove('tocando'); el.classList.add('enviando'); }],
+        [1400, function () { el.classList.remove('enviando'); el.classList.add('listo'); }]
+      ]);
+    },
     chat: function (el) {
       var msj = $$('.wa-msj', el), escribe = el.querySelector('.wa-escribe'), globo = document.querySelector('.globo-cel');
       seguido([
