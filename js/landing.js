@@ -71,7 +71,7 @@
 
   // video de la portada (detrás de la MacBook), si no se pidió menos movimiento ni ahorro de
   // datos. En el celular va una versión más liviana. Mientras carga se ve la foto fija.
-  var video = document.querySelector('.escena-video');
+  var video = document.querySelector('.portada-video');
   var conDatos = !(navigator.connection && navigator.connection.saveData);
   if (video && conDatos && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var arrancar = function () {
