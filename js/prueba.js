@@ -2,6 +2,8 @@
  * "Probar gratis" (05/12/2026): antes de la charla, un formulario corto. Los botones con [data-prueba] abren esta
  * ventana (si vienen de un plan, con data-plan="start|plus|pro" ya elegido). Al enviar, se abre WhatsApp con todo
  * escrito para launa: así el primer mensaje ya trae qué alojamiento es, cuántas unidades, dónde y qué necesita.
+ * Además el pedido queda guardado en aloia (mi.aloia.app/api/alta, accion 'pedido' → tabla pedidos_prueba), por si
+ * la persona no llega a tocar Enviar en WhatsApp.
  * Sin JavaScript, los botones siguen yendo a WhatsApp como antes (el href no se tocó).
  */
 (function () {
@@ -33,9 +35,11 @@
             '<option value="plus">aloia plus (hasta 15 unidades)</option><option value="pro">aloia pro (hasta 30 unidades)</option></select></label>' +
           '<label class="pc ancho"><span>¿Qué te gustaría resolver? <i>(opcional)</i></span><textarea name="necesita" rows="3" placeholder="Ej.: se me pisan las reservas de Booking y Airbnb, quiero saber cuánto gano por mes…"></textarea></label>' +
         '</div>' +
+        '<label class="prueba-web" aria-hidden="true">Web <input name="web" tabindex="-1" autocomplete="off"></label>' +
         '<p class="prueba-error" role="alert" hidden></p>' +
         '<button type="submit" class="btn btn-grande prueba-enviar">Enviar por WhatsApp</button>' +
         '<p class="prueba-nota">Se abre WhatsApp con tus datos ya escritos: solo tocá Enviar.</p>' +
+        '<p class="prueba-priv">Usamos estos datos solo para contactarte por tu prueba. Más en <a href="privacidad.html" target="_blank" rel="noopener">Privacidad</a>.</p>' +
       '</div>' +
       '<div class="prueba-paso" data-paso="2" hidden>' +
         '<h2>¡Listo<b class="pt">!</b></h2>' +
@@ -90,6 +94,12 @@
     if (canales.length) lineas.push('• Me reservan por: ' + canales.join(', '));
     if (plan) lineas.push('• Plan: aloia ' + plan);
     if (necesita) lineas.push('• Quiero resolver: ' + necesita);
+    // además queda guardado en aloia (por si no llega a mandar el WhatsApp). Sin esperar la respuesta.
+    try {
+      fetch('https://mi.aloia.app/api/alta', { method: 'POST', mode: 'no-cors', keepalive: true,
+        body: JSON.stringify({ accion: 'pedido', nombre: nombre, alojamiento: aloj, tipo: tipo, unidades: unidades, donde: donde,
+          canales: canales, plan: plan, necesita: necesita, web: f.web.value }) }).catch(function () {});
+    } catch (er) {}
     var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(lineas.join('\n'));
     dlg.querySelector('.prueba-otra').href = url;
     window.open(url, '_blank', 'noopener');
