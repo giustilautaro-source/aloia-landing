@@ -771,7 +771,7 @@ img,svg{display:block}
 
 /* (05/12/2026) "Probar gratis": el formulario corto antes de la charla (js/prueba.js).
    (06/12/2026) con más diseño: arriba una franja en los colores de aloia con tres ventajas; abajo, sobre un fondo suave,
-   los campos en tres bloques blancos numerados y el botón verde de WhatsApp */
+   los campos en tres bloques blancos numerados. Se envía directo (ya no abre WhatsApp) */
 dialog.prueba{border:0;padding:0;border-radius:24px;width:min(580px,calc(100vw - 32px));max-height:calc(100dvh - 32px);color:var(--tinta);box-shadow:var(--sombra-alta);overflow:auto;background:var(--crema)}
 dialog.prueba::backdrop{background:rgba(2,53,58,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .prueba button{font-family:var(--sans)}
@@ -803,6 +803,11 @@ dialog.prueba::backdrop{background:rgba(2,53,58,.55);backdrop-filter:blur(3px);-
 .pc input::placeholder,.pc textarea::placeholder{color:var(--tinta-tenue)}
 .pc input:hover,.pc select:hover,.pc textarea:hover{border-color:var(--linea-fuerte)}
 .pc textarea{resize:vertical;min-height:84px}
+.pc>label>span{font-size:13px;font-weight:700;color:var(--tinta)}
+.prueba-tel{display:flex;gap:8px}
+.prueba-tel select{flex:0 0 auto;width:auto;padding-right:30px}
+.prueba-tel input{flex:1;min-width:0}
+.prueba-ayuda{font-size:12px;color:var(--tinta-tenue)}
 .pc input:focus,.pc select:focus,.pc textarea:focus{outline:0;background:#fff;border-color:var(--teal);box-shadow:0 0 0 3px rgba(9,132,143,.15)}
 .prueba-chips{display:flex;flex-wrap:wrap;gap:8px}
 .prueba-chips .chip{position:relative;cursor:pointer}
@@ -814,9 +819,10 @@ dialog.prueba::backdrop{background:rgba(2,53,58,.55);backdrop-filter:blur(3px);-
 .prueba-chips .chip input:checked+span svg{width:14px}
 .prueba-chips .chip input:focus-visible+span{outline:3px solid rgba(9,132,143,.35);outline-offset:2px}
 .prueba-error{margin:2px 0 0;padding:10px 14px;border-radius:12px;background:var(--ambar-fondo);color:var(--ambar);font-size:14px;font-weight:600}
-.prueba-enviar{width:100%;margin-top:16px;background:#1E8E50;border-color:#1E8E50;box-shadow:0 12px 26px -12px rgba(30,142,80,.75)}
-.prueba-enviar:hover{background:#17703F;border-color:#17703F}
-.prueba-wa-ic{width:20px;height:20px;fill:currentColor}
+.prueba-enviar{width:100%;margin-top:16px}
+.prueba-enviar:disabled{opacity:.7;cursor:default;transform:none}
+.prueba-enviar-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.prueba-error a{color:inherit;font-weight:700}
 .prueba-nota{margin:10px 0 0;text-align:center;font-size:13px;color:var(--tinta-suave)}
 .prueba-priv{margin:6px 0 0;text-align:center;font-size:12px;color:var(--tinta-tenue)}
 .prueba-priv a{color:var(--tinta-suave)}
