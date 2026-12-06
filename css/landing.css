@@ -833,6 +833,9 @@ dialog.prueba::backdrop{background:rgba(2,53,58,.55);backdrop-filter:blur(3px);-
 .prueba-listo h3{margin:0 0 8px;font-size:24px;letter-spacing:-.02em;color:var(--profundo)}
 .prueba-listo .prueba-lead{margin:0 auto 12px;max-width:400px}
 .prueba-cerrar{margin-top:6px}
+dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
+.prueba.es-listo .prueba-top,.prueba.es-listo .prueba-x{display:none}
+.prueba.es-listo .prueba-cuerpo{padding:32px 28px 28px}
 @media (max-width:640px){
   dialog.prueba{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
   .prueba-top{padding:24px 20px 22px}
@@ -840,4 +843,5 @@ dialog.prueba::backdrop{background:rgba(2,53,58,.55);backdrop-filter:blur(3px);-
   .prueba-cuerpo{padding:14px 14px 22px}
   .prueba-grupo{padding:14px 14px 16px}
   .prueba-campos{grid-template-columns:1fr}
+  dialog.prueba.es-listo{width:calc(100vw - 32px);height:fit-content;border-radius:24px;margin:auto}
 }
