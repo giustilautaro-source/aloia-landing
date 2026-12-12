@@ -454,17 +454,28 @@
     </div>
   </section>
 
-  <!-- OPINIONES (solo frases reales y aprobadas por cada cliente) -->
+  <!-- OPINIONES (solo frases reales y aprobadas por cada cliente; el logo va en .cita-logo cuando lo tengamos) -->
   <section class="bloque opiniones" id="opiniones">
-    <figure class="cita" data-reveal>
-      <p class="ceja">Lo que dicen quienes la usan</p>
-      <svg class="cita-ic" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9.7 6.6 2.4 19.8 0l2 5.6C14.5 7.4 10.9 11.4 10.6 18H20v18zm27 0V22C27 9.7 33.6 2.4 46.8 0l2 5.6c-7.3 1.8-10.9 5.8-11.2 12.4H47v18z"/></svg>
-      <blockquote>Antes llevaba las reservas y los pagos por separado, y a veces se me complicaba organizar todo. Con aloia tengo el calendario, los huéspedes y los cobros en un solo lugar. Me simplificó mucho el día&nbsp;a&nbsp;día.</blockquote>
-      <figcaption>
-        <span class="cita-av">P</span>
-        <span><b>Patricia</b><small>Madre Tierra · Uspallata, Mendoza</small></span>
-      </figcaption>
-    </figure>
+    <div class="cab" data-reveal>
+      <h2>Alojamientos que confían en aloia<b class="pt">.</b></h2>
+      <p class="lead">Cada vez más alojamientos eligen una forma más simple de gestionar su negocio.</p>
+    </div>
+    <div class="citas">
+      <figure class="cita" data-reveal>
+        <figcaption class="cita-neg">
+          <span class="cita-logo con-img"><img src="media/logos/madre-tierra.png" alt="Logo de Madre Tierra" width="200" height="200" loading="lazy"></span>
+          <span><b>Madre Tierra</b><small>Uspallata, Mendoza · Complejo de cabañas</small></span>
+        </figcaption>
+        <blockquote>“Con aloia tenemos las reservas, los pagos y el registro de huéspedes en un solo lugar. Antes anotábamos todo por separado y ahora es mucho más fácil llevar el control.”</blockquote>
+      </figure>
+      <figure class="cita" style="--d:90ms" data-reveal>
+        <figcaption class="cita-neg">
+          <span class="cita-logo con-img"><img src="media/logos/intiyan.png" alt="Logo de Intiyan" width="300" height="127" loading="lazy"></span>
+          <span><b>Intiyan</b><small>Uspallata, Mendoza · Complejo de cabañas</small></span>
+        </figcaption>
+        <blockquote>“Lo que más nos gustó fue poder sincronizar las reservas de Booking y Airbnb y tener un calendario siempre actualizado. Es muy fácil de usar y nos asesoraron muy bien desde el primer día.”</blockquote>
+      </figure>
+    </div>
   </section>
 
   <!-- PRECIOS (los mismos que oryx) -->
@@ -472,31 +483,35 @@
     <div class="cab" data-reveal>
       <p class="ceja">Planes y precios</p>
       <h2>14 días gratis<b class="pt">.</b></h2>
-      <p class="lead">Después, pagás el plan que elijas, por mes y en pesos argentinos. </p>
+      <p class="lead">Después, pagás el plan que elijas, por mes o por año, en pesos argentinos. Es el precio final: no se suman impuestos.</p>
       <p class="lanzamiento-caja"><b>Precio de lanzamiento hasta el 28 de febrero.</b> Si te sumás ahora, el descuento te queda para siempre.</p>
+      <div class="periodo" role="group" aria-label="Cómo querés pagar"><button type="button" class="on" data-periodo="mes" aria-pressed="true">Mensual</button><button type="button" data-periodo="anio" aria-pressed="false">Anual <span>2 meses gratis</span></button></div>
     </div>
     <div class="planes">
       <article class="plan-c" data-reveal>
         <div class="plan-top"><h3><span class="plan-marca">aloia</span> start</h3></div>
-        <p class="plan-quien">Todo lo que necesitás para administrar tus primeros alojamientos.</p>
-        <p class="plan-antes"><s>$ 119.900</s><span class="plan-ahorro">33% de ahorro</span></p>
-        <p class="plan-precio"><b>$ 79.900</b><span>/ mes</span></p>
+        <p class="plan-quien">Todo el día a día de tus primeros alojamientos.</p>
+        <p class="plan-antes"><s data-pmes="$ 119.900" data-panio="$ 958.800">$ 119.900</s><span class="plan-ahorro" data-pmes="33% de ahorro" data-panio="2 meses gratis">33% de ahorro</span></p>
+        <p class="plan-precio"><b data-pmes="$ 79.900" data-panio="$ 799.000">$ 79.900</b><span data-pmes="/ mes" data-panio="/ año">/ mes</span></p>
+        <p class="plan-equiv" data-pmes="Precio final, sin impuestos aparte" data-panio="Equivale a $ 66.583 por mes">Precio final, sin impuestos aparte</p>
         <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>Hasta 5 unidades</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>Hasta 2 usuarios</b></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Alta guiada</li><li><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>Soporte por WhatsApp</li></ul>
         <a class="btn btn-sec" data-prueba data-plan="start" href="https://wa.me/5491173019000?text=Hola!%20Quiero%20probar%20aloia%2014%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 14 días</a>
       </article>
       <article class="plan-c destacado" data-reveal style="--d:90ms">
         <div class="plan-top"><h3><span class="plan-marca">aloia</span> plus</h3><span class="recomendado">Recomendado</span></div>
-        <p class="plan-quien">Más alojamientos, todo bajo control.</p>
-        <p class="plan-antes"><s>$ 224.900</s><span class="plan-ahorro">33% de ahorro</span></p>
-        <p class="plan-precio"><b>$ 149.900</b><span>/ mes</span></p>
+        <p class="plan-quien">Suma facturación con ARCA, Mercado Pago y el asistente con IA.</p>
+        <p class="plan-antes"><s data-pmes="$ 224.900" data-panio="$ 1.798.800">$ 224.900</s><span class="plan-ahorro" data-pmes="33% de ahorro" data-panio="2 meses gratis">33% de ahorro</span></p>
+        <p class="plan-precio"><b data-pmes="$ 149.900" data-panio="$ 1.499.000">$ 149.900</b><span data-pmes="/ mes" data-panio="/ año">/ mes</span></p>
+        <p class="plan-equiv" data-pmes="Precio final, sin impuestos aparte" data-panio="Equivale a $ 124.917 por mes">Precio final, sin impuestos aparte</p>
         <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>Hasta 15 unidades</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>Hasta 5 usuarios, con permisos</b></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Alta guiada</li><li><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>Soporte por WhatsApp</li></ul>
         <a class="btn" data-prueba data-plan="plus" href="https://wa.me/5491173019000?text=Hola!%20Quiero%20probar%20aloia%2014%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 14 días</a>
       </article>
       <article class="plan-c" data-reveal style="--d:180ms">
         <div class="plan-top"><h3><span class="plan-marca">aloia</span> pro</h3></div>
         <p class="plan-quien">Para complejos y hoteles con más unidades.</p>
-        <p class="plan-antes"><s>$ 344.900</s><span class="plan-ahorro">33% de ahorro</span></p>
-        <p class="plan-precio"><b>$ 229.900</b><span>/ mes</span></p>
+        <p class="plan-antes"><s data-pmes="$ 344.900" data-panio="$ 2.758.800">$ 344.900</s><span class="plan-ahorro" data-pmes="33% de ahorro" data-panio="2 meses gratis">33% de ahorro</span></p>
+        <p class="plan-precio"><b data-pmes="$ 229.900" data-panio="$ 2.299.000">$ 229.900</b><span data-pmes="/ mes" data-panio="/ año">/ mes</span></p>
+        <p class="plan-equiv" data-pmes="Precio final, sin impuestos aparte" data-panio="Equivale a $ 191.583 por mes">Precio final, sin impuestos aparte</p>
         <ul class="plan-spec"><li><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></svg><b>Hasta 30 unidades</b></li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.7-3.6 3.5-5.6 7-5.6s6.3 2 7 5.6"/></svg><b>Hasta 10 usuarios, con permisos</b></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Alta guiada</li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Capacitación para tu equipo</li><li><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>Soporte prioritario, en el día</li></ul>
         <a class="btn btn-sec" data-prueba data-plan="pro" href="https://wa.me/5491173019000?text=Hola!%20Quiero%20probar%20aloia%2014%20d%C3%ADas%20gratis." target="_blank" rel="noopener">Probar gratis 14 días</a>
       </article>
@@ -506,18 +521,38 @@
       <a class="btn btn-sec" href="https://wa.me/5491173019000?text=Hola!%20Quiero%20hablar%20del%20plan%20aloia%20enterprise." target="_blank" rel="noopener"><svg class="ic-wa" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/></svg>Hablemos</a>
     </div>
     <div class="incluido" data-reveal>
-      <h3>Todos los planes incluyen</h3>
-      <ul class="tildes inc-funciones">
-        <li>Todas tus unidades en un mismo calendario</li>
-        <li>Sincronización con Booking y Airbnb mediante iCal</li>
-        <li>Carga inteligente de reservas desde PDF o captura</li>
-        <li>Gestión de huéspedes, señas y saldos</li>
-        <li>Registro de huéspedes y vouchers personalizados</li>
-        <li>Avisos y mensajes preparados para WhatsApp</li>
-        <li>Asistente con IA que contesta solo por WhatsApp</li>
-        <li>Cobros con Mercado Pago y facturación con ARCA</li>
-        <li>Ingresos, ocupación y reportes por unidad</li>
-      </ul>
+      <h3>Compará los planes y elegí el que mejor se adapte a vos</h3>
+      <div class="cmp-caja">
+      <table class="cmp">
+        <thead><tr><th scope="col"><span class="vh">Función</span></th><th scope="col">start</th><th scope="col" class="cmp-dest">plus</th><th scope="col">pro</th></tr></thead>
+        <tbody>
+          <tr class="cmp-grupo"><th colspan="4" scope="colgroup">El día a día</th></tr>
+          <tr><th scope="row">Calendario y reservas de todas tus unidades</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Sincronización con Booking y Airbnb</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Carga de reservas desde PDF o captura</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Limpieza: qué preparar y cuándo</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr class="cmp-grupo"><th colspan="4" scope="colgroup">Tus huéspedes</th></tr>
+          <tr><th scope="row">Huéspedes, señas y saldos</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Registro online y vouchers</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Mensajes listos para WhatsApp</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Reseñas</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Asistente con IA que contesta por WhatsApp</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td class="tx">Más uso</td></tr>
+          <tr class="cmp-grupo"><th colspan="4" scope="colgroup">Cobros y números</th></tr>
+          <tr><th scope="row">Ingresos, gastos y resultado</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Estadísticas y reportes por unidad</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Cobros con Mercado Pago</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Facturación electrónica con ARCA</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Página propia para reservar online</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr class="cmp-grupo"><th colspan="4" scope="colgroup">Tu equipo y la ayuda</th></tr>
+          <tr><th scope="row">Unidades</th><td class="tx"><span class="cmp-hasta">Hasta </span>5</td><td class="tx"><span class="cmp-hasta">Hasta </span>15</td><td class="tx"><span class="cmp-hasta">Hasta </span>30</td></tr>
+          <tr><th scope="row">Usuarios</th><td class="tx"><span class="cmp-hasta">Hasta </span>2</td><td class="tx"><span class="cmp-hasta">Hasta </span>5</td><td class="tx"><span class="cmp-hasta">Hasta </span>10</td></tr>
+          <tr><th scope="row">Permisos por usuario</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Alta guiada</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Capacitación para tu equipo</th><td><span class="no" aria-label="No incluido">–</span></td><td><span class="no" aria-label="No incluido">–</span></td><td><span class="si" aria-label="Incluido">✓</span></td></tr>
+          <tr><th scope="row">Soporte por WhatsApp</th><td><span class="si" aria-label="Incluido">✓</span></td><td><span class="si" aria-label="Incluido">✓</span></td><td class="tx">Prioritario</td></tr>
+        </tbody>
+      </table>
+      </div>
       <ul class="inc-extra">
         <li><span class="inc-ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.5c1.6.6 2.7 2.1 3 4.5"/></svg></span><span><b>Alta guiada sin costo</b><small>Lo dejamos andando juntos con tu alojamiento.</small></span></li>
         <li><span class="inc-ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><span><b>Soporte incluido</b><small>Si tenés una duda, te ayudamos.</small></span></li>
@@ -525,7 +560,7 @@
         <li><span class="inc-ic"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 18.5z"/></svg></span><span><b>Tus datos en la nube</b><small>Si se rompe el celular, entrás desde otro.</small></span></li>
       </ul>
     </div>
-    <p class="planes-nota" data-reveal>Una <b>unidad</b> es una habitación, cabaña, departamento o espacio que se reserva de forma independiente. Todos los planes tienen 14 días de prueba gratis. El asistente con IA trae un uso por mes que crece con cada plan. El precio de lanzamiento vale para quienes se suman hasta el 28 de febrero de 2027, y ese descuento sobre el precio de lista se mantiene mientras sigas con aloia. Las comisiones de Mercado Pago y de las plataformas de reservas las cobran ellas, aparte del plan.</p>
+    <p class="planes-nota" data-reveal>Una <b>unidad</b> es una habitación, cabaña, departamento o espacio que se reserva de forma independiente. Todos los planes tienen 14 días de prueba gratis. Los precios son finales: no se suman impuestos. Si pagás el año entero, son 2 meses gratis. En plus y pro, el asistente con IA trae un uso por mes, que en pro es mayor. El precio de lanzamiento vale para quienes se suman hasta el 28 de febrero de 2027, y ese descuento sobre el precio de lista se mantiene mientras sigas con aloia. Las comisiones de Mercado Pago y de las plataformas de reservas las cobran ellas, aparte del plan.</p>
   </section>
 
   <!-- CIERRE -->
@@ -587,11 +622,11 @@
       </details>
       <details>
         <summary>¿Puedo cobrar con Mercado Pago?</summary>
-        <p>Sí. Conectás la cuenta de Mercado Pago del negocio y le mandás al huésped el link de pago. La plata va directo a tu cuenta.</p>
+        <p>Sí. Conectás la cuenta de Mercado Pago del negocio y le mandás al huésped el link de pago. La plata va directo a tu cuenta. Está en los planes plus y pro.</p>
       </details>
       <details>
         <summary>¿Puedo facturar desde aloia?</summary>
-        <p>Sí. Conectás aloia con ARCA y hacés la factura electrónica directo desde la app, sin salir de aloia.</p>
+        <p>Sí. Conectás aloia con ARCA y hacés la factura electrónica directo desde la app, sin salir de aloia. Está en los planes plus y pro.</p>
       </details>
       <details>
         <summary>¿Puedo sumar a alguien que me ayuda?</summary>

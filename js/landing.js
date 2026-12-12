@@ -118,3 +118,14 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: .12 });
   document.querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
 })();
+
+// (12/12/2026) planes: mensual o anual (2 meses gratis)
+(function () {
+  var g = document.querySelector('.periodo'); if (!g) return;
+  g.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-periodo]'); if (!b) return;
+    var p = b.getAttribute('data-periodo');
+    g.querySelectorAll('button').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    document.querySelectorAll('#precios [data-pmes]').forEach(function (el) { el.textContent = el.getAttribute(p === 'anio' ? 'data-panio' : 'data-pmes'); });
+  });
+})();

@@ -924,3 +924,58 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
   .reg-cel .rg-3{left:-8px}
   .reg-cel .rg-4{right:-8px}
 }
+
+/* (12/12/2026) planes: mensual o anual, y la comparativa por módulos */
+.periodo{display:inline-flex;gap:4px;margin:18px 0 0;padding:4px;border-radius:999px;background:#fff;border:1px solid var(--linea)}
+.periodo button{font:inherit;font-size:15px;font-weight:700;padding:9px 18px;border:0;border-radius:999px;background:none;color:var(--tinta-suave);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.periodo button.on{background:var(--teal-oscuro);color:#fff}
+.periodo button span{padding:2px 8px;border-radius:999px;background:var(--ok-fondo);color:var(--ok);font-size:12px;font-weight:800}
+.plan-equiv{margin:4px 0 0;font-size:13.5px;color:var(--tinta-suave);min-height:1.4em}
+.cmp-caja{margin-top:18px;overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:11px 10px;border-bottom:1px solid var(--linea);text-align:center;vertical-align:middle}
+.cmp thead th{font-size:16px;font-weight:800;color:var(--teal-oscuro);padding-top:4px}
+.cmp thead th.cmp-dest{color:var(--violeta)}
+.cmp tbody th{text-align:left;font-weight:500;color:var(--tinta);width:52%}
+.cmp tr.cmp-grupo th{padding:20px 10px 8px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--violeta);border-bottom:1px solid var(--linea)}
+.cmp tbody tr:first-child.cmp-grupo th{padding-top:8px}
+.cmp .si{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--lavanda);color:var(--teal);font-size:13px;font-weight:800}
+.cmp .no{color:var(--tinta-tenue)}
+.cmp td.tx{font-size:14px;font-weight:700;color:var(--teal-oscuro)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:640px){
+  .periodo button{padding:9px 14px;font-size:14.5px}
+  .cmp{font-size:14px}
+  .cmp th,.cmp td{padding:10px 4px}
+  .cmp tbody th{width:auto;padding-left:0}
+  .cmp thead th{font-size:14px}
+  .cmp td.tx{font-size:12.5px}
+}
+.cmp td.tx{white-space:nowrap}
+@media (max-width:640px){
+  .cmp .cmp-hasta{display:none}
+  .cmp td.tx{white-space:normal;font-size:12px}
+  .cmp th:not([scope=row]),.cmp td{width:17%}
+  .cmp-caja{margin-left:-6px;margin-right:-6px}
+}
+
+/* (12/12/2026) opiniones: el alojamiento (logo y nombre) arriba y la frase abajo; mismas tarjetas, livianas */
+.opiniones .cab{margin-bottom:32px}
+.citas{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1040px;margin:0 auto}
+.citas .cita{max-width:none;margin:0;padding:26px 28px;border-radius:22px;box-shadow:0 1px 2px rgba(12,32,35,.04);text-align:left;display:flex;flex-direction:column;gap:16px}
+.cita-neg{display:flex;align-items:center;gap:12px;margin:0}
+.cita-logo{flex:0 0 auto;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--crema);border:1px solid var(--lavanda);color:var(--teal-oscuro);font-weight:800;font-size:15px;letter-spacing:-.02em;overflow:hidden}
+.cita-logo img{width:100%;height:100%;object-fit:contain}
+.cita-neg b{display:block;font-size:16.5px;font-weight:700;color:var(--tinta)}
+.cita-neg small{display:block;margin-top:1px;font-size:13.5px;color:var(--tinta-suave)}
+.citas .cita blockquote{margin:0;font-size:17px;line-height:1.6;font-weight:400;letter-spacing:0;color:var(--tinta)}
+@media (max-width:820px){.citas{grid-template-columns:1fr;gap:14px}.citas .cita{padding:22px 20px}.citas .cita blockquote{font-size:16px}}
+.cita-logo{width:88px}
+.cita-logo.con-img{padding:0;background:none;border:0;border-radius:0}
+.cita-logo.con-img img{width:88px;height:48px}
+/* logo más chico y la tarjeta centrada: logo arriba, nombre y lugar abajo, y la frase */
+.citas .cita{text-align:center;align-items:center}
+.cita-neg{flex-direction:column;gap:8px}
+.cita-logo.con-img{width:auto;height:auto}
+.cita-logo.con-img img{width:auto;height:40px;max-width:96px}
+.citas .cita .cita-neg{text-align:center}
