@@ -987,3 +987,11 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 .cmp td.cmp-extra{font-size:13px;line-height:1.25}
 .cmp td.cmp-extra small{display:block;font-size:11.5px;font-weight:600;color:var(--tinta-suave)}
 @media (max-width:640px){.cmp td.cmp-extra{font-size:11.5px}.cmp td.cmp-extra small{font-size:10px;white-space:nowrap}}
+/* (12/12/2026) precios: "todo incluido en todos los planes" en vez de la tabla comparativa */
+.incluido .todo-inc{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 28px}
+.todo-inc li{display:flex;align-items:flex-start;gap:9px;font-size:15px;line-height:1.45;color:var(--tinta)}
+.todo-inc svg{flex:0 0 auto;width:18px;height:18px;margin-top:2px;fill:none;stroke:var(--teal);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.incluido .sin-letra{list-style:none;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:8px}
+.sin-letra li{padding:7px 14px;border-radius:999px;background:var(--lavanda);color:var(--teal-oscuro);font-size:14px;font-weight:700}
+@media (max-width:900px){.incluido .todo-inc{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.incluido .todo-inc{grid-template-columns:1fr;gap:9px}.sin-letra li{font-size:13px;padding:6px 12px}}
