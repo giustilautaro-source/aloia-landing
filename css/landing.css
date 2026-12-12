@@ -889,3 +889,8 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
   .captura-scroll img{width:760px;max-width:none}
 }
 .fila.ancha .fila-txt .fila-ceja{justify-self:start}
+/* (12/12/2026) precio de lanzamiento (igual que en la página de launa) */
+.plan-antes{display:flex;align-items:center;gap:10px;margin:22px 0 -14px;font-size:15px;color:var(--tinta-tenue)}
+.plan-antes s{font-weight:600}
+.plan-ahorro{padding:3px 10px;border-radius:999px;background:var(--ok-fondo);color:var(--ok);font-size:12.5px;font-weight:800}
+.lead .lanzamiento{color:var(--violeta)}
