@@ -845,3 +845,47 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
   .prueba-campos{grid-template-columns:1fr}
   dialog.prueba.es-listo{width:calc(100vw - 32px);height:fit-content;border-radius:24px;margin:auto}
 }
+
+/* (12/12/2026) finanzas con indicadores */
+.finanzas .queda{align-items:baseline;flex-wrap:wrap;gap:2px 14px}
+.queda-det{flex-basis:100%;font-size:12.5px;color:var(--tinta-suave)}
+.finanzas .queda b{white-space:nowrap;font-size:30px}
+.finanzas .queda b span{font-weight:inherit;color:inherit}
+.finanzas .queda span small{display:block;font-size:12.5px;font-weight:500;color:var(--tinta-suave);margin-top:3px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.kpi{border:1px solid var(--linea);border-radius:14px;padding:12px 12px 11px;min-width:0}
+.kpi>span{display:block;font-size:12.5px;color:var(--tinta-suave)}
+.kpi>b{display:block;font-size:22px;letter-spacing:-.02em;color:var(--teal-oscuro);font-variant-numeric:tabular-nums;margin:2px 0 1px;white-space:nowrap}
+.kpi>small{display:block;font-size:11.5px;color:var(--tinta-tenue)}
+.kpi .barra{height:6px;margin:5px 0 4px}
+.canales-tit{margin:0 0 8px;font-size:15px;color:var(--tinta-suave)}
+.canales-barra{display:flex;gap:2px;height:14px;background:none}
+.canales-barra i{border-radius:3px}
+.canales-barra i:first-child{border-radius:99px 3px 3px 99px}
+.canales-barra i:last-child{border-radius:3px 99px 99px 3px}
+.c-dir{background:var(--teal)!important}.c-boo{background:var(--violeta)!important}.c-air{background:var(--ambar-fuerte)!important}
+.canales-ley{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--tinta-suave)}
+.canales-ley li{display:flex;align-items:center;gap:7px}
+.canales-ley li i{width:10px;height:10px;border-radius:3px;flex:none}
+.canales-ley b{color:var(--tinta)}
+@media(max-width:640px){.kpis{gap:7px}.kpi{padding:10px 9px}.kpi>b{font-size:18px}.kpi>span{font-size:11.5px}}
+/* (12/12/2026) capturas reales de la app */
+.captura{max-width:528px;margin:0 auto;width:100%}
+.captura img{display:block;width:100%;height:auto;border-radius:18px;background:#fff;box-shadow:var(--sombra-alta),0 0 0 1px rgba(18,58,63,.06)}
+.fila.ancha{grid-template-columns:1fr;gap:34px}
+.fila.ancha .fila-txt{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;align-items:start}
+.fila.ancha .fila-txt .fila-ceja,.fila.ancha .fila-txt h3{grid-column:1}
+.fila.ancha .fila-txt p{grid-column:1}
+.fila.ancha .fila-txt .tildes{grid-column:2;grid-row:2/span 2;margin-top:14px}
+.fila.ancha .captura{max-width:none}
+.fila.ancha .fila-viva::before{inset:10% -2% -8% 4%}
+.cel-foto{background:#EFF3F4}
+.cel-foto img{position:absolute;top:46px;left:0;width:100%;height:auto}
+@media (max-width:960px){
+  .fila.ancha .fila-txt{display:block}
+  .fila.ancha .fila-txt .tildes{margin-top:22px}
+  /* el calendario se desliza de costado en el celular, para que se lea */
+  .captura-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:10px}
+  .captura-scroll img{width:760px;max-width:none}
+}
+.fila.ancha .fila-txt .fila-ceja{justify-self:start}

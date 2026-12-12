@@ -82,7 +82,7 @@
         <div class="mac-base"><span class="mac-hueco"></span></div>
         <span class="mac-sombra"></span>
       </div>
-      <p class="solo-lectores">Una MacBook con la pantalla de inicio de aloia: quién se va hoy, quién llega, el próximo ingreso y el calendario del mes.</p>
+      <p class="solo-lectores">Una MacBook con la pantalla de inicio de aloia: qué pasa hoy en cada cabaña, quién entra, quién sale y cuánto falta cobrar.</p>
 
       <!-- globitos: cosas que la app hace de verdad -->
       <div class="globo g1" aria-hidden="true">
@@ -200,32 +200,36 @@
       </ul>
     </div>
 
-    <div class="fila">
+      <!-- (12/12/2026) capturas reales de la app (datos de ejemplo de "Cabañas del Valle") -->
+    <div class="fila ancha">
       <div class="fila-txt" data-reveal>
-        <span class="fila-ceja">Reservas</span>
-        <h3>Sabés quién llega<b class="pt">,</b> quién se va y qué falta cobrar<b class="pt">.</b></h3>
-        <p>Las reservas de Booking y Airbnb entran solas, y las directas van al mismo calendario. Cada reserva con su seña, su saldo y cómo pagó.</p>
-        <ul class="tildes solo-compu">
-          <li>Señas y saldos pendientes, siempre a mano</li>
-          <li>Cobros en pesos y dólares, y link de Mercado Pago</li>
-          <li>El voucher listo para mandar</li>
+        <span class="fila-ceja">Calendario</span>
+        <h3>Todas tus cabañas en un mismo calendario<b class="pt">.</b></h3>
+        <p>Las reservas de Booking y Airbnb entran solas y las directas las cargás en un minuto. Ves de un vistazo qué cabaña está ocupada y cuál libre, todo el mes.</p>
+        <ul class="tildes">
+          <li>Cuando cargás una reserva, aloia elige una cabaña libre</li>
+          <li>Te preguntan "¿tenés lugar?" y te dice qué cabañas están libres</li>
+          <li>Grupos en varias cabañas y la limpieza del día</li>
         </ul>
       </div>
-      <div class="fila-viva solo-compu" data-reveal style="--d:120ms">
-        <div class="viva reserva" data-viva="reserva">
-          <div class="viva-cab">
-            <div><p class="viva-ceja">Reserva directa</p><p class="viva-tit">Martina Sosa</p><p class="viva-sub">4 huéspedes · WhatsApp</p></div>
-            <span class="chip-ej">Ejemplo</span>
-          </div>
-          <ul class="renglones">
-            <li><span>Check-in</span><b data-fecha="1">—</b></li>
-            <li><span>Check-out</span><b data-fecha="4">—</b></li>
-            <li><span>3 noches × USD 120</span><b>USD 360</b></li>
-            <li><span>Seña recibida <small>Transferencia</small></span><b class="verde">− USD 120</b></li>
-          </ul>
-          <div class="total"><span>Saldo pendiente</span><b>USD <span>240</span></b></div>
-          <div class="boton-wa"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span class="antes">Mandar voucher por WhatsApp</span><span class="despues">Voucher enviado ✓✓</span></div>
-        </div>
+      <div class="fila-viva captura captura-scroll" data-reveal style="--d:120ms">
+        <img src="media/app-calendario.jpg" width="968" height="251" alt="Calendario de aloia: diciembre con tres cabañas y sus reservas" loading="lazy" decoding="async">
+      </div>
+    </div>
+
+    <div class="fila">
+      <div class="fila-txt" data-reveal>
+        <span class="fila-ceja">Cobros</span>
+        <h3>Sabés quién pagó<b class="pt">,</b> quién señó y cuánto te falta cobrar<b class="pt">.</b></h3>
+        <p>Cada reserva con su seña y su saldo. En "Sin cobrar" tenés todo lo que te deben, y con un toque le pedís el pago al huésped por WhatsApp.</p>
+        <ul class="tildes">
+          <li>Cobros en pesos y dólares, con el dólar del día</li>
+          <li>Link de pago de Mercado Pago</li>
+          <li>El voucher listo para mandar cuando paga</li>
+        </ul>
+      </div>
+      <div class="fila-viva captura" data-reveal style="--d:120ms">
+        <img src="media/app-cobros.jpg" width="528" height="485" alt="Reservas sin cobrar en aloia: cuánto falta cobrar en cada una y el botón Cobrar" loading="lazy" decoding="async">
       </div>
     </div>
 
@@ -301,10 +305,39 @@
 
     <div class="fila">
       <div class="fila-txt" data-reveal>
+        <span class="fila-ceja">Registro de huéspedes</span>
+        <h3>El registro lo completa el huésped<b class="pt">,</b> antes de llegar<b class="pt">.</b></h3>
+        <p>Una semana antes le llega el link. Saca una foto del DNI o del pasaporte y los datos se completan solos. Suma a sus acompañantes, el auto, y firma la declaración jurada desde el celular. Vos lo ves en la reserva, sin papeles en la recepción.</p>
+        <ul class="tildes">
+          <li>La foto del documento completa los datos</li>
+          <li>Acompañantes, auto (marca, modelo y patente) y firma</li>
+          <li>Cada huésped queda guardado para la próxima vez</li>
+        </ul>
+      </div>
+      <div class="fila-viva fila-cel" data-reveal style="--d:120ms">
+        <div class="huesped-cel">
+          <div class="iphone" aria-hidden="true">
+            <span class="ip-btn ip-accion"></span><span class="ip-btn ip-vol1"></span><span class="ip-btn ip-vol2"></span><span class="ip-btn ip-power"></span>
+            <div class="ip-bisel">
+              <div class="cel cel-foto">
+                <div class="cel-isla"></div>
+                <img src="media/app-registro.jpg" width="390" height="844" alt="" loading="lazy" decoding="async">
+                <div class="cel-home"></div>
+              </div>
+            </div>
+          </div>
+          <p class="solo-lectores">El registro online en el celular del huésped: elige con qué documento viaja y le saca una foto.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="fila al-reves">
+      <div class="fila-txt" data-reveal>
         <span class="fila-ceja">Finanzas</span>
         <h3>Ingresos<b class="pt">,</b> comisiones y ocupación<b class="pt">,</b> sin hacer cuentas<b class="pt">.</b></h3>
-        <p>Lo reservado, lo cobrado, lo que falta cobrar y lo que te queda después de las comisiones. Mes por mes.</p>
+        <p>Lo que te queda después de las comisiones, la ocupación, cuántas noches se queda cada huésped y de dónde vienen tus reservas. Mes por mes, de un vistazo.</p>
         <ul class="tildes solo-compu">
+          <li>Lo reservado, lo cobrado y lo que falta cobrar</li>
           <li>Las comisiones de cada plataforma, separadas</li>
           <li>La ocupación del mes, para saber cómo vas</li>
           <li>Si administrás para otros: tu fee y lo de cada dueño</li>
@@ -316,18 +349,27 @@
             <div><p class="viva-tit">Finanzas · <span data-mes></span></p><p class="viva-sub">5 reservas · 16 noches</p></div>
             <span class="chip-ej">Ejemplo</span>
           </div>
-          <div class="barra-fila"><div class="barra-txt"><span>Reservado</span><b>USD <span>1.845</span></b></div><div class="barra"><i style="--w:100%"></i></div></div>
-          <div class="barra-fila"><div class="barra-txt"><span>Comisiones de Booking y Airbnb</span><b class="gris">− USD <span>136</span></b></div><div class="barra"><i class="b-gris" style="--w:7.4%"></i></div></div>
-          <div class="queda"><span>Te queda</span><b>USD <span>1.709</span></b></div>
-          <div class="ocupa">
-            <div class="ocupa-txt"><span>Ocupación</span><b><span data-ocupacion>53</span>%</b></div>
-            <div class="ocupa-noches"></div>
+          <!-- (12/12/2026) Lautaro: indicadores de un vistazo (lo que queda, ocupación, noches, de dónde vienen) -->
+          <div class="queda"><span>Te queda</span><b>USD <span>1.709</span></b><small class="queda-det">USD 1.845 reservado − USD 136 de comisiones</small></div>
+          <div class="kpis">
+            <div class="kpi"><span>Ocupación</span><b><span data-ocupacion>52</span>%</b><div class="barra"><i data-ocupacion-barra style="--w:52%"></i></div><small>16 de <span data-noches-mes>31</span> noches</small></div>
+            <div class="kpi"><span>Estadía</span><b>3,2</b><small>noches promedio</small></div>
+            <div class="kpi"><span>Tarifa</span><b>USD 115</b><small>promedio por noche</small></div>
+          </div>
+          <div class="canales">
+            <p class="canales-tit">De dónde vienen las reservas</p>
+            <div class="barra canales-barra" role="img" aria-label="Directas 40%, Booking 40%, Airbnb 20%"><i class="c-dir" style="--w:40%"></i><i class="c-boo" style="--w:40%"></i><i class="c-air" style="--w:20%"></i></div>
+            <ul class="canales-ley">
+              <li><i class="c-dir"></i>Directas <b>40%</b></li>
+              <li><i class="c-boo"></i>Booking <b>40%</b></li>
+              <li><i class="c-air"></i>Airbnb <b>20%</b></li>
+            </ul>
           </div>
         </div>
-      </div>
+    </div>
     </div>
 
-    <div class="fila al-reves">
+    <div class="fila">
       <div class="fila-txt" data-reveal>
         <span class="fila-ceja">Facturación</span>
         <h3>Facturás cada reserva<b class="pt">,</b> en un toque<b class="pt">.</b></h3>
@@ -464,7 +506,7 @@
       <span class="wordmark cierre-marca">aloia<i>.</i></span>
       <h2>Probala 30 días gratis<b class="pt">.</b><br><span>Con tus reservas de verdad<b class="pt">.</b></span></h2>
       <ol class="empezar">
-        <li><b>1</b>Nos escribís por WhatsApp</li>
+        <li><b>1</b>Nos dejás tus datos</li>
         <li><b>2</b>Te dejamos la cuenta lista</li>
         <li><b>3</b>Subís tu primera reserva</li>
       </ol>

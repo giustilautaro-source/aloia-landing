@@ -23,6 +23,8 @@
   var nochesMes = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 0).getDate();
   $$('.ocupa-noches').forEach(function (el) { for (var i = 0; i < nochesMes; i++) el.appendChild(document.createElement('i')); });
   $$('[data-ocupacion]').forEach(function (el) { el.textContent = Math.round(16 / nochesMes * 100); });
+  $$('[data-ocupacion-barra]').forEach(function (el) { el.style.setProperty('--w', Math.round(16 / nochesMes * 100) + '%'); });
+  $$('[data-noches-mes]').forEach(function (el) { el.textContent = nochesMes; });
 
   function seguido(pasos) {   // [[ms, fn], ...] uno atrás del otro
     if (quieto) { pasos.forEach(function (p) { p[1](); }); return; }
@@ -46,7 +48,7 @@
       el.classList.add('vivo');
       var noches = $$('.ocupa-noches i', el);
       var ocup = [1, 2, 3, 7, 8, 9, 12, 13, 14, 19, 20, 21, 22, 26, 27, 28]; // 16 de 30
-      seguido(ocup.map(function (n) { return [70, function () { noches[n].classList.add('on'); }]; }));
+      if (noches.length) seguido(ocup.map(function (n) { return [70, function () { noches[n].classList.add('on'); }]; }));
     },
     respuesta: function (el) {
       var caja = el.querySelector('.respuesta-txt'), txt = caja.dataset.escribe;
