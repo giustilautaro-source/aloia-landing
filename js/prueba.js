@@ -53,7 +53,7 @@
             }).join('') +
           '</div></fieldset>' +
           '<label class="pc ancho"><span>Plan</span><select name="plan">' +
-            '<option value="">Todavía no sé</option><option value="start">aloia start (hasta 3 unidades)</option>' +
+            '<option value="">Todavía no sé</option><option value="start">aloia start (hasta 5 unidades)</option>' +
             '<option value="plus">aloia plus (hasta 15 unidades)</option><option value="pro">aloia pro (hasta 30 unidades)</option></select></label>' +
           '<label class="pc ancho"><span>¿Qué te gustaría resolver? <i>(opcional)</i></span><textarea name="necesita" rows="3" placeholder="Ej.: se me pisan las reservas de Booking y Airbnb, quiero saber cuánto gano por mes…"></textarea></label>' +
         '</div></section>' +
