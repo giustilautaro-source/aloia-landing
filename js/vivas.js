@@ -82,19 +82,10 @@
     }
   };
 
-  // (12/12/2026) el registro de huéspedes, de punta a punta y en ronda: los 4 pasos en el celular, "¡Listo!",
-  // el aviso de que te llegó y el registro completo en aloia. Con menos movimiento, queda en el final.
+  // (12/12/2026) el registro: los globitos de los pasos aparecen de a uno (Lautaro: "con globitos como los demás")
   ARMAR.registro = function (el) {
-    var fotos = $$('.rv-p', el), pasos = $$('.rv-pasos li', el);
-    var mostrar = function (n) {   // n: 1..7
-      el.dataset.paso = n;
-      fotos.forEach(function (f, i) { f.classList.toggle('ver', i === Math.min(n, 5) - 1); });
-      pasos.forEach(function (p, i) { p.classList.toggle('ver', i === Math.min(n, 5) - 1); });
-      el.classList.toggle('aviso', n === 5 || n === 6); el.classList.toggle('app', n === 6);
-    };
-    if (quieto) { mostrar(6); return; }
-    var n = 0, DUR = [0, 2600, 2600, 2400, 2600, 2200, 9800, 900];
-    (function sig() { n = n % 7 + 1; mostrar(n); setTimeout(sig, DUR[n]); })();
+    var gs = $$('.rg-g', el);
+    seguido(gs.map(function (g, i) { return [i ? 800 : 300, function () { g.classList.add('ver'); }]; }));
   };
 
   var io = quieto ? null : new IntersectionObserver(function (entries) {

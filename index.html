@@ -116,7 +116,7 @@
           <span class="integra-mas">y más</span>
         </div>
       </div>
-      <span class="integra-sep" aria-hidden="true"></span>
+      <span class="integra-sep integra-sep-h" aria-hidden="true"></span>
       <div class="integra-col">
         <p class="integra-tit">Recibí tus pagos a través de</p>
         <div class="integra-logos">
@@ -129,6 +129,15 @@
         <div class="integra-logos">
           <img class="lg-arca" src="media/logos/arca.png" width="100" height="26" alt="ARCA">
         </div>
+      </div>
+      <!-- (12/12/2026) el asistente de WhatsApp (API oficial de Meta) que contesta solo -->
+      <span class="integra-sep" aria-hidden="true"></span>
+      <div class="integra-col">
+        <p class="integra-tit">Integrado con</p>
+        <div class="integra-logos">
+          <span class="lg-wa"><svg class="wa-glifo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2z"/><path fill="#fff" d="M9.18 7.33c-.2-.45-.41-.46-.6-.47h-.51c-.18 0-.46.07-.7.33-.24.26-.92.9-.92 2.19s.94 2.54 1.07 2.71c.13.18 1.82 2.91 4.49 3.96 2.22.88 2.67.7 3.15.66.48-.04 1.56-.64 1.78-1.26.22-.62.22-1.15.15-1.26-.07-.11-.24-.18-.51-.31-.26-.13-1.56-.77-1.8-.86-.24-.09-.42-.13-.6.13-.18.26-.69.86-.84 1.04-.15.18-.31.2-.57.07-.26-.13-1.11-.41-2.11-1.3-.78-.7-1.31-1.56-1.46-1.82-.15-.26-.02-.4.11-.53.12-.12.26-.31.4-.46.13-.15.18-.26.26-.44.09-.18.04-.33-.02-.46-.07-.13-.58-1.43-.81-1.95z"/></svg>WhatsApp</span>
+        </div>
+        <p class="integra-nota">Un asistente con IA responde las consultas al instante</p>
       </div>
     </div>
   </section>
@@ -237,12 +246,13 @@
       <div class="fila-txt" data-reveal>
         <span class="fila-ceja">Huéspedes</span>
         <h3>A cada huésped le llega lo que tiene que llegarle<b class="pt">,</b> a tiempo<b class="pt">.</b></h3>
-        <p>aloia te avisa qué mandar cada día, con el mensaje ya escrito. Lo mandás por WhatsApp en un toque, con tu nombre y tu logo.</p>
+        <p>aloia te avisa qué mandar cada día, con el mensaje ya escrito. Lo mandás por WhatsApp en un toque, con tu nombre y tu logo. Y si conectás tu WhatsApp, un asistente con IA contesta solo las consultas.</p>
         <ul class="tildes">
           <li><b>Una semana antes:</b> el pedido de pago y el registro</li>
           <li><b>Cuando paga:</b> el voucher de la reserva</li>
           <li><b>El día antes:</b> horario, ubicación y normas</li>
           <li><b>Cuando se va:</b> el aviso de salida y el pedido de reseña</li>
+          <li><b>Cuando consultan:</b> el asistente con IA les dice si hay lugar, cuánto sale y les manda el link de pago. Si no sabe algo, te avisa</li>
         </ul>
       </div>
       <div class="fila-viva fila-cel" data-reveal style="--d:120ms">
@@ -314,29 +324,37 @@
           <li>Cada huésped queda guardado para la próxima vez</li>
         </ul>
       </div>
-      <!-- (12/12/2026) el registro de punta a punta: el huésped lo completa en el celular y a vos te llega completo (capturas reales, datos inventados) -->
-      <div class="fila-viva registro-vivo" data-reveal style="--d:120ms" data-viva="registro">
-        <div class="rv-escena" aria-hidden="true">
-          <div class="iphone">
+      <!-- (12/12/2026) Lautaro: el registro como las demás, el celular quieto y globitos que cuentan los pasos (antes pasaban capturas y no se entendía) -->
+      <div class="fila-viva fila-cel" data-reveal style="--d:120ms">
+        <div class="huesped-cel reg-cel" data-viva="registro">
+          <div class="iphone" aria-hidden="true">
             <span class="ip-btn ip-accion"></span><span class="ip-btn ip-vol1"></span><span class="ip-btn ip-vol2"></span><span class="ip-btn ip-power"></span>
             <div class="ip-bisel">
-              <div class="cel cel-foto rv-cel">
+              <div class="cel cel-foto">
                 <div class="cel-isla"></div>
-                <img class="rv-p" src="media/registro-1.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-2.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-3.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-4.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-5.jpg" width="390" height="844" alt="" loading="lazy" decoding="async">
+                <img src="media/registro-1.jpg" width="390" height="844" alt="" loading="lazy" decoding="async">
                 <div class="cel-home"></div>
               </div>
             </div>
           </div>
-          <div class="rv-aviso"><span class="globo-ic ic-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Te llegó el registro de Carla</b><small>Cabaña 2 · 3 personas · con auto</small></span></div>
-          <div class="rv-app">
-            <div class="rv-app-barra"><span></span><span></span><span></span><b>aloia</b></div>
-            <div class="rv-app-vista"><img src="media/registro-dueno.jpg" width="700" height="1868" alt="" loading="lazy" decoding="async"></div>
+          <div class="globo rg-g rg-1" aria-hidden="true">
+            <span class="globo-ic ic-teal"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><circle cx="12" cy="12.5" r="3.2"/><path d="M8.5 6l1.5-2h4l1.5 2"/></svg></span>
+            <span><b>Sacó foto del DNI</b><small>Sus datos se completaron solos</small></span>
           </div>
+          <div class="globo rg-g rg-2" aria-hidden="true">
+            <span class="globo-ic ic-violeta"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9" r="2.3"/><path d="M16 14.6c2.3.1 4 1.5 4.5 4.4"/></svg></span>
+            <span><b>Sumó 2 acompañantes</b><small>y el auto: Toyota Corolla</small></span>
+          </div>
+          <div class="globo rg-g rg-3" aria-hidden="true">
+            <span class="globo-ic ic-ambar"><svg viewBox="0 0 24 24"><path d="M4 17c2.5-1 3.5-6 5.5-6s1 5 3 5 2.5-3 4-3 1.5 2 3.5 2"/><path d="M4 20.5h16"/></svg></span>
+            <span><b>Firmó la declaración</b><small>Desde su celular</small></span>
+          </div>
+          <div class="globo rg-g rg-4" aria-hidden="true">
+            <span class="globo-ic ic-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+            <span><b>Te llegó el registro de Carla</b><small>Cabaña 2 · completo, sin papeles</small></span>
+          </div>
+          <p class="solo-lectores">El huésped completa el registro en su celular: saca una foto del DNI y sus datos se completan solos, suma a sus acompañantes y el auto, y firma la declaración jurada. Al terminar, a vos te llega el registro completo.</p>
         </div>
-        <ol class="rv-pasos" aria-hidden="true">
-          <li>Foto del DNI</li><li>Sus datos y el auto</li><li>Acompañantes</li><li>Firma</li><li>Te llega a vos</li>
-        </ol>
-        <p class="solo-lectores">El huésped completa el registro en su celular: saca una foto del DNI y sus datos se completan solos, suma el auto y a sus acompañantes y firma. Al terminar, el registro completo le llega al alojamiento, con el documento, la declaración jurada y la firma.</p>
       </div>
     </div>
 
@@ -495,6 +513,7 @@
         <li>Gestión de huéspedes, señas y saldos</li>
         <li>Registro de huéspedes y vouchers personalizados</li>
         <li>Avisos y mensajes preparados para WhatsApp</li>
+        <li>Asistente con IA que contesta solo por WhatsApp</li>
         <li>Cobros con Mercado Pago y facturación con ARCA</li>
         <li>Ingresos, ocupación y reportes por unidad</li>
       </ul>
