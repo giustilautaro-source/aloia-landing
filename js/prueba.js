@@ -22,9 +22,9 @@
       '<button type="button" class="prueba-x" aria-label="Cerrar">&times;</button>' +
       '<div class="prueba-top">' +
         '<span class="prueba-eti">Prueba gratis</span>' +
-        '<h2 id="prueba-tit">Probá aloia gratis 10 días<b class="pt">.</b></h2>' +
+        '<h2 id="prueba-tit">Probá aloia gratis 14 días<b class="pt">.</b></h2>' +
         '<p class="prueba-lead">Contanos de tu alojamiento y te dejamos la cuenta lista para empezar.</p>' +
-        '<ul class="prueba-ventajas"><li>' + check + 'Te escribimos en el día</li><li>' + check + 'Te ayudamos a empezar</li><li>' + check + '10 días sin cargo</li></ul>' +
+        '<ul class="prueba-ventajas"><li>' + check + 'Te escribimos en el día</li><li>' + check + 'Te ayudamos a empezar</li><li>' + check + '14 días sin cargo</li></ul>' +
       '</div>' +
       '<div class="prueba-cuerpo">' +
       '<div class="prueba-paso" data-paso="1">' +
@@ -149,7 +149,7 @@
     var canales = [].slice.call(form.querySelectorAll('input[name="canales"]:checked')).map(function (c) { return c.value; });
     var aloj = mayus(limpio(f.alojamiento.value)), necesita = limpio(f.necesita.value), plan = f.plan.value;
     var lineas = [
-      'Hola! Quiero probar aloia 10 días gratis.',
+      'Hola! Quiero probar aloia 14 días gratis.',
       '',
       '• Nombre: ' + nombre,
       '• WhatsApp: ' + whatsapp + (email ? ' · ' + email : ''),
