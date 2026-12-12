@@ -546,7 +546,7 @@ img,svg{display:block}
   .fila.al-reves .fila-txt{order:0}
   .fila-txt{max-width:620px}
   .planes{grid-template-columns:1fr;max-width:520px;margin:0 auto}
-  .plan-c.destacado{order:-1}
+  /* (12/12/2026) Lautaro: en el celular también, del más barato al más caro */
   .incluido .inc-extra{grid-template-columns:1fr 1fr}
   .plan-quien{min-height:0}
 }
@@ -893,4 +893,38 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 .plan-antes{display:flex;align-items:center;gap:10px;margin:22px 0 -14px;font-size:15px;color:var(--tinta-tenue)}
 .plan-antes s{font-weight:600}
 .plan-ahorro{padding:3px 10px;border-radius:999px;background:var(--ok-fondo);color:var(--ok);font-size:12.5px;font-weight:800}
-.lead .lanzamiento{color:var(--violeta)}
+.lanzamiento-caja{display:inline-block;margin:16px 0 0;padding:10px 18px;border-radius:999px;background:var(--violeta-fondo);color:var(--salida-tinta);font-size:15.5px;line-height:1.4}
+.lanzamiento-caja b{color:var(--violeta)}
+@media (max-width:640px){.lanzamiento-caja{border-radius:16px}}
+/* (12/12/2026) el registro de punta a punta: el celular del huésped pasa por los pasos y al final te llega a vos */
+.registro-vivo{max-width:560px;margin:0 auto;width:100%}
+.rv-escena{position:relative;display:flex;justify-content:flex-start;padding-left:6px}
+.rv-cel .rv-p{position:absolute;top:46px;left:0;width:100%;height:auto;opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-cel .rv-p:first-of-type,.rv-cel .rv-p.ver{opacity:1;transform:none}
+.registro-vivo[data-paso] .rv-p:first-of-type:not(.ver){opacity:0}
+.rv-aviso{position:absolute;z-index:3;right:0;top:44px;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 11px;border-radius:18px;background:#fff;box-shadow:var(--sombra-alta),0 0 0 1px rgba(18,58,63,.05);font-size:14px;line-height:1.3;opacity:0;transform:translateY(-10px) scale(.95);transition:opacity .45s,transform .5s cubic-bezier(.2,.8,.2,1.2)}
+.rv-aviso b{display:block;color:var(--teal-oscuro)}
+.rv-aviso small{display:block;font-size:12.5px;color:var(--tinta-suave)}
+.rv-app{position:absolute;z-index:2;right:-10px;top:124px;width:320px;height:500px;border-radius:18px;background:#fff;overflow:hidden;box-shadow:var(--sombra-alta),0 0 0 1px rgba(18,58,63,.07);opacity:0;transform:translateX(34px) scale(.96);transition:opacity .55s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-app-barra{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-bottom:1px solid var(--linea);background:#F6F9FA}
+.rv-app-barra span{width:9px;height:9px;border-radius:50%;background:#D5DEE0}
+.rv-app-barra b{margin-left:8px;font-size:13px;color:var(--teal-oscuro)}
+.rv-app-vista{height:calc(100% - 32px);overflow:hidden}
+.rv-app-vista img{display:block;width:100%;height:auto}
+.registro-vivo.aviso .rv-aviso,.registro-vivo.app .rv-app{opacity:1;transform:none}
+.registro-vivo.app .rv-app-vista img{animation:rv-baja 8s ease-in-out 1s forwards}
+@keyframes rv-baja{to{transform:translateY(calc(-100% + 468px))}}
+.rv-pasos{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:7px;counter-reset:rv}
+.rv-pasos li{counter-increment:rv;padding:5px 12px 5px 6px;border-radius:999px;background:#fff;border:1px solid var(--linea);font-size:13px;font-weight:600;color:var(--tinta-suave);display:flex;align-items:center;gap:6px;transition:background .3s,color .3s,border-color .3s}
+.rv-pasos li::before{content:counter(rv);display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--lavanda);color:var(--teal);font-size:11.5px;font-weight:800}
+.rv-pasos li:last-child::before{content:'✓'}
+.rv-pasos li.ver{background:var(--teal);border-color:var(--teal);color:#fff}
+.rv-pasos li.ver::before{background:rgba(255,255,255,.22);color:#fff}
+@media (max-width:640px){
+  .rv-escena .iphone{zoom:.84}
+  .rv-escena{padding-left:0}
+  .rv-app{width:232px;height:390px;top:150px;right:-6px}
+  @keyframes rv-baja{to{transform:translateY(calc(-100% + 358px))}}
+  .rv-escena{padding-top:30px}
+  .rv-aviso{top:0;right:-6px;font-size:13px;padding:9px 12px 9px 9px}
+}

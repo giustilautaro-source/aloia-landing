@@ -307,27 +307,36 @@
       <div class="fila-txt" data-reveal>
         <span class="fila-ceja">Registro de huéspedes</span>
         <h3>El registro lo completa el huésped<b class="pt">,</b> antes de llegar<b class="pt">.</b></h3>
-        <p>Una semana antes le llega el link. Saca una foto del DNI o del pasaporte y los datos se completan solos. Suma a sus acompañantes, el auto, y firma la declaración jurada desde el celular. Vos lo ves en la reserva, sin papeles en la recepción.</p>
+        <p>Una semana antes le llega el link. Saca una foto del DNI o del pasaporte y los datos se completan solos. Suma a sus acompañantes, el auto, y firma la declaración jurada desde el celular. Cuando termina, a vos te llega completo: documento, declaración y firma. Sin papeles en la recepción.</p>
         <ul class="tildes">
           <li>La foto del documento completa los datos</li>
           <li>Acompañantes, auto (marca, modelo y patente) y firma</li>
           <li>Cada huésped queda guardado para la próxima vez</li>
         </ul>
       </div>
-      <div class="fila-viva fila-cel" data-reveal style="--d:120ms">
-        <div class="huesped-cel">
-          <div class="iphone" aria-hidden="true">
+      <!-- (12/12/2026) el registro de punta a punta: el huésped lo completa en el celular y a vos te llega completo (capturas reales, datos inventados) -->
+      <div class="fila-viva registro-vivo" data-reveal style="--d:120ms" data-viva="registro">
+        <div class="rv-escena" aria-hidden="true">
+          <div class="iphone">
             <span class="ip-btn ip-accion"></span><span class="ip-btn ip-vol1"></span><span class="ip-btn ip-vol2"></span><span class="ip-btn ip-power"></span>
             <div class="ip-bisel">
-              <div class="cel cel-foto">
+              <div class="cel cel-foto rv-cel">
                 <div class="cel-isla"></div>
-                <img src="media/app-registro.jpg" width="390" height="844" alt="" loading="lazy" decoding="async">
+                <img class="rv-p" src="media/registro-1.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-2.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-3.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-4.jpg" width="390" height="844" alt="" loading="lazy" decoding="async"><img class="rv-p" src="media/registro-5.jpg" width="390" height="844" alt="" loading="lazy" decoding="async">
                 <div class="cel-home"></div>
               </div>
             </div>
           </div>
-          <p class="solo-lectores">El registro online en el celular del huésped: elige con qué documento viaja y le saca una foto.</p>
+          <div class="rv-aviso"><span class="globo-ic ic-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Te llegó el registro de Carla</b><small>Cabaña 2 · 3 personas · con auto</small></span></div>
+          <div class="rv-app">
+            <div class="rv-app-barra"><span></span><span></span><span></span><b>aloia</b></div>
+            <div class="rv-app-vista"><img src="media/registro-dueno.jpg" width="700" height="1868" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
+        <ol class="rv-pasos" aria-hidden="true">
+          <li>Foto del DNI</li><li>Sus datos y el auto</li><li>Acompañantes</li><li>Firma</li><li>Te llega a vos</li>
+        </ol>
+        <p class="solo-lectores">El huésped completa el registro en su celular: saca una foto del DNI y sus datos se completan solos, suma el auto y a sus acompañantes y firma. Al terminar, el registro completo le llega al alojamiento, con el documento, la declaración jurada y la firma.</p>
       </div>
     </div>
 
@@ -444,7 +453,8 @@
     <div class="cab" data-reveal>
       <p class="ceja">Planes y precios</p>
       <h2>10 días gratis<b class="pt">.</b></h2>
-      <p class="lead">Después, pagás el plan que elijas, por mes y en pesos argentinos. <b class="lanzamiento">Precio especial de lanzamiento.</b></p>
+      <p class="lead">Después, pagás el plan que elijas, por mes y en pesos argentinos. </p>
+      <p class="lanzamiento-caja"><b>Precio de lanzamiento hasta el 28 de febrero.</b> Si te sumás ahora, el descuento te queda para siempre.</p>
     </div>
     <div class="planes">
       <article class="plan-c" data-reveal>
@@ -495,7 +505,7 @@
         <li><span class="inc-ic"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-8 6 6 0 0 0-11.6 1.6A3.3 3.3 0 0 0 7 18.5z"/></svg></span><span><b>Tus datos en la nube</b><small>Si se rompe el celular, entrás desde otro.</small></span></li>
       </ul>
     </div>
-    <p class="planes-nota" data-reveal>Una <b>unidad</b> es una habitación, cabaña, departamento o espacio que se reserva de forma independiente. Todos los planes tienen 10 días de prueba gratis. Las comisiones de Mercado Pago y de las plataformas de reservas las cobran ellas, aparte del plan.</p>
+    <p class="planes-nota" data-reveal>Una <b>unidad</b> es una habitación, cabaña, departamento o espacio que se reserva de forma independiente. Todos los planes tienen 10 días de prueba gratis. El precio de lanzamiento vale para quienes se suman hasta el 28 de febrero de 2027, y ese descuento sobre el precio de lista se mantiene mientras sigas con aloia. Las comisiones de Mercado Pago y de las plataformas de reservas las cobran ellas, aparte del plan.</p>
   </section>
 
   <!-- CIERRE -->
