@@ -203,7 +203,7 @@ img,svg{display:block}
 .ip-vol1{left:-3px;top:205px;height:62px}
 .ip-vol2{left:-3px;top:280px;height:62px}
 .ip-power{right:-3px;top:225px;height:100px}
-.cel{position:relative;width:338px;height:735px;border-radius:42px;background:#ECE5DD;overflow:hidden}
+.cel{position:relative;width:338px;height:640px;border-radius:42px;background:#ECE5DD;overflow:hidden}
 .cel-isla{position:absolute;z-index:4;top:9px;left:50%;transform:translateX(-50%);width:97px;height:29px;border-radius:15px;background:#050506}
 .cel-estado{position:absolute;z-index:3;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:4px 30px 0 36px;color:#111}
 .cel-estado b{font-size:15px;font-weight:700;letter-spacing:-.01em}
@@ -979,3 +979,7 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 .cita-logo.con-img{width:auto;height:auto}
 .cita-logo.con-img img{width:auto;height:40px;max-width:96px}
 .citas .cita .cita-neg{text-align:center}
+/* (12/12/2026) en start: si quiere ARCA o Mercado Pago, que elija plus aunque tenga pocas unidades */
+.plan-c .plan-spec:has(+ .plan-pasa){margin-bottom:14px}
+.plan-pasa{margin:0 0 22px;padding:0 4px;font-size:13.5px;line-height:1.5;color:var(--tinta-suave)}
+.plan-pasa b{color:var(--teal-oscuro)}
