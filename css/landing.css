@@ -995,3 +995,21 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 .sin-letra li{padding:7px 14px;border-radius:999px;background:var(--lavanda);color:var(--teal-oscuro);font-size:14px;font-weight:700}
 @media (max-width:900px){.incluido .todo-inc{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.incluido .todo-inc{grid-template-columns:1fr;gap:9px}.sin-letra li{font-size:13px;padding:6px 12px}}
+/* (14/12/2026) planes por etapa: start organiza, plus automatiza, pro profesionaliza */
+.plan-lema{margin:4px 0 0;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--violeta)}
+.plan-c .plan-quien{margin-top:8px;min-height:90px}
+.plan-lista{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:20px 0 -14px;font-size:13.5px;color:var(--tinta-suave)}
+.plan-lista span[data-pmes]{font-weight:700;color:var(--tinta-suave)}
+.plan-c .plan-spec{margin-bottom:0}
+.plan-claves{list-style:none;margin:10px 0 26px;padding:0;display:grid;gap:9px}
+.plan-claves li{display:flex;align-items:flex-start;gap:9px;font-size:15px;line-height:1.45;color:var(--tinta)}
+.plan-claves svg{flex:0 0 auto;width:18px;height:18px;margin-top:2px;fill:none;stroke:var(--teal);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.plan-medida-2{display:block;margin-top:4px}
+.plan-medida-btns{display:flex;gap:10px;flex:0 0 auto}
+.compara h3{font-size:20px}
+.compara .cmp tbody th{width:55%}
+@media (max-width:960px){.plan-c .plan-quien{min-height:0}}
+@media (max-width:640px){
+  .plan-medida-btns{flex-direction:column}
+  .plan-medida-btns .btn{width:100%}
+}
