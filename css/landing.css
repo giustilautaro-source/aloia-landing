@@ -56,7 +56,7 @@ img,svg{display:block}
 .portada-fondo::after{content:'';position:absolute;inset:0;background:radial-gradient(900px 420px at 50% 230px,rgba(2,53,58,.55),transparent 75%),linear-gradient(180deg,rgba(2,53,58,.72) 0%,rgba(2,53,58,.6) 40%,rgba(2,53,58,.22) 70%,#fff 100%)}
 .portada > :not(.portada-fondo){position:relative;z-index:1}
 .portada h1{color:#fff!important;text-shadow:0 2px 28px rgba(0,0,0,.35)}
-.portada h1 span{color:var(--teal-medio)!important}
+.portada h1 span{color:#FFFFFF!important}   /* (16/12/2026, launa v1.5: antes #96DCE4) */
 .portada .bajada{color:#fff;font-weight:500;text-shadow:0 1px 14px rgba(0,0,0,.4)}
 .portada .sobre{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .portada .btn-sec{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
