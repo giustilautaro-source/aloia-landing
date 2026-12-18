@@ -1013,3 +1013,7 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
   .plan-medida-btns{flex-direction:column}
   .plan-medida-btns .btn{width:100%}
 }
+/* (18/12/2026, Lautaro: "el logo de la landing como el manual") el "by launa" como en el manual v1.5 (arquitectura de marca):
+   letras separadas, más firme y en grafito, del mismo ancho que la palabra aloia. */
+.marca .by{font-weight:600;letter-spacing:.2em;color:#5D5A66;margin-top:4px;margin-left:1px;white-space:nowrap}
+.ap-marca .by{letter-spacing:.2em}
