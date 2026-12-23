@@ -1024,12 +1024,12 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 :root{
   --glass-top:rgb(255 255 255 / .62);--glass-bottom:rgb(255 255 255 / .42);--glass-wide:rgb(255 255 255 / .78);
   --glass-edge:rgb(255 255 255 / .7);--glass-shine:rgb(255 255 255 / .95);--glass-shine-low:rgb(255 255 255 / .5)}
-.globo,.wa-flota{--glass-top:rgb(255 255 255 / .9);--glass-bottom:rgb(255 255 255 / .76)}
+.globo,.wa-flota{--glass-top:rgb(255 255 255 / .82);--glass-bottom:rgb(255 255 255 / .64)}
 /* la barra de arriba flota sobre la foto, igual que en la app (Lautaro: "en la landing, aplicar ese efecto que queda bueno"):
    una píldora, como el botón de abajo del celular. No ocupa lugar: la portada empieza arriba de todo y deja el espacio */
 .nav{--nav-alto:80px;height:var(--nav-alto);margin-bottom:calc(var(--nav-alto) * -1);padding:12px 24px 0;background:none;border:0;pointer-events:none}
 /* de punta a punta (Lautaro): el logo a la izquierda y los botones a la derecha, sin el tope de 1180 px */
-.nav-in{--glass-top:rgb(255 255 255 / .88);--glass-bottom:rgb(255 255 255 / .72);max-width:none;height:66px;padding:0 14px 0 28px;border:1px solid var(--linea);border-radius:999px;background:#fff;
+.nav-in{max-width:none;height:66px;padding:0 14px 0 28px;border:1px solid var(--linea);border-radius:999px;background:#fff;
   box-shadow:0 10px 30px -6px rgb(0 0 0 / .28);pointer-events:auto}
 .portada{padding-top:calc(96px + 76px)}
 html{scroll-padding-top:56px}   /* al ir a una parte desde el menú, que la barra no tape el cartelito de arriba del título */
@@ -1044,9 +1044,24 @@ html{scroll-padding-top:56px}   /* al ir a una parte desde el menú, que la barr
     box-shadow:0 10px 30px -6px rgb(0 0 0 / .28);transform:translateY(calc(100% + 60px))}
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  .nav-links a:not(:hover){color:#3F3D45}   /* más oscuros: con la foto atrás se leían poco */
-  .nav-in{background:linear-gradient(to bottom,var(--glass-top),var(--glass-bottom));-webkit-backdrop-filter:blur(14px) saturate(1.8);backdrop-filter:blur(14px) saturate(1.8);
-    border-color:var(--glass-edge);box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px var(--glass-shine-low),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1)}
+  /* (Lautaro: "no es tan transparente, se puede poner un poco más líquido") dos estados, los cambia js/landing.js:
+     .sobre-foto, casi transparente con letras blancas; si no, más llena (.7) y letras oscuras, que se lean sobre cualquier cosa */
+  .nav{--nav-vidrio:rgb(255 255 255 / .7);--nav-borde:rgb(255 255 255 / .7);--nav-luz:rgb(255 255 255 / .95);--nav-luz-baja:rgb(255 255 255 / .5);
+    --nav-logo:var(--teal);--nav-by:#45424D;--nav-tx:#33313A;--nav-entrar:var(--teal-oscuro);--nav-toque:rgb(28 27 33 / .07);--nav-filtro:blur(10px) saturate(1.8);--nav-punto:var(--violeta)}
+  .nav.sobre-foto{--nav-filtro:blur(5px) saturate(1.15) brightness(1.08);--nav-punto:var(--violeta-suave);--nav-vidrio:rgb(255 255 255 / .1);--nav-borde:rgb(255 255 255 / .34);--nav-luz:rgb(255 255 255 / .6);--nav-luz-baja:rgb(255 255 255 / .22);
+    --nav-logo:#fff;--nav-by:rgb(255 255 255 / .85);--nav-tx:#fff;--nav-entrar:#fff;--nav-toque:rgb(255 255 255 / .16)}
+  /* bajando por la portada le pasa por atrás el título blanco: un poco más de borroso y un velo azul, para que se lea */
+  .nav.sobre-foto.con-borde{--nav-vidrio:rgb(24 44 74 / .42);--nav-filtro:blur(12px) saturate(1.2)}
+  .globo small{color:#45424D}
+  .nav-in{background:var(--nav-vidrio);-webkit-backdrop-filter:var(--nav-filtro);backdrop-filter:var(--nav-filtro);border-color:var(--nav-borde);
+    box-shadow:inset 0 1px 1px var(--nav-luz),inset 0 -1px 1px var(--nav-luz-baja),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1);transition:background-color .25s,border-color .25s,box-shadow .25s}
+  /* sobre la foto, el botón va blanco: azul sobre azul no se distinguía */
+  .nav .btn-chico{transition:none}   /* sin transición: a mitad de camino quedaba blanco sobre blanco */
+  .nav.sobre-foto .btn-chico{background:#fff;border-color:#fff;color:var(--teal-oscuro)}
+  .nav.sobre-foto .btn-chico:hover{background:#E8EDF4;border-color:#E8EDF4}
+  .nav .wordmark{color:var(--nav-logo)}.nav .wordmark i{color:var(--nav-punto)}.nav .marca .by{color:var(--nav-by)}.nav .nav-links a{color:var(--nav-tx)}.nav .btn-link{color:var(--nav-entrar)}
+  .nav .nav-links a:hover,.nav .btn-link:hover{color:var(--nav-tx);background:var(--nav-toque);border-radius:999px}
+  .nav .wordmark,.nav .marca .by,.nav .nav-links a,.nav .btn-link{transition:color .25s,background-color .15s}
   .globo,.cta-movil{background:linear-gradient(to bottom,var(--glass-top),var(--glass-bottom));-webkit-backdrop-filter:blur(9px) saturate(1.9);backdrop-filter:blur(9px) saturate(1.9);
     border:1px solid var(--glass-edge);box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px var(--glass-shine-low),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1)}
   @media (min-width:641px){
@@ -1054,4 +1069,7 @@ html{scroll-padding-top:56px}   /* al ir a una parte desde el menú, que la barr
       border-color:var(--glass-edge);box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px var(--glass-shine-low),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1)}
   }
 }
-@media (prefers-reduced-transparency:reduce){.cta-movil,.globo,.nav-in{background:#fff}@media (min-width:641px){.wa-flota,.wa-flota:hover{background:#fff}}}
+@media (prefers-reduced-transparency:reduce){
+  .nav.sobre-foto .btn-chico,.nav.sobre-foto .btn-chico:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+  .nav,.nav.sobre-foto{--nav-punto:var(--violeta);--nav-logo:var(--teal);--nav-by:#45424D;--nav-tx:#33313A;--nav-entrar:var(--teal-oscuro);--nav-toque:rgb(28 27 33 / .07)}
+  .cta-movil,.globo,.nav-in{background:#fff}@media (min-width:641px){.wa-flota,.wa-flota:hover{background:#fff}}}

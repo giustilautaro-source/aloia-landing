@@ -37,7 +37,14 @@
 
   // la barra de arriba muestra su línea cuando ya bajaste un poco
   var nav = document.querySelector('.nav');
-  var alBajar = function () { nav && nav.classList.toggle('con-borde', scrollY > 8); };
+  // sobre la foto de la portada, la barra va casi transparente con letras blancas; cuando le pasa por atrás la computadora
+  // (pantalla blanca) o ya está en lo blanco de la página, letras oscuras
+  var escena = document.querySelector('.escena');
+  var alBajar = function () {
+    if (!nav) return;
+    nav.classList.toggle('con-borde', scrollY > 8);
+    if (escena) nav.classList.toggle('sobre-foto', escena.getBoundingClientRect().top > nav.getBoundingClientRect().bottom + 24);
+  };
   addEventListener('scroll', alBajar, { passive: true }); alBajar();
 
   // botón fijo en el celular: aparece cuando ya pasaste los botones de la
