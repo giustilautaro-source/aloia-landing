@@ -1017,24 +1017,27 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 .marca .by{font-weight:600;letter-spacing:.2em;color:#5D5A66;margin-top:4px;margin-left:1px;white-space:nowrap}
 .ap-marca .by{letter-spacing:.2em}
 
-/* ---------- barras de vidrio (22/12/2026, igual que en la app y en celeria: los mismos números) ----------
-   Compu: la barra de arriba. Celular: la de abajo flota, redondeada; la de arriba va sólida (el iPhone ya desenfoca ahí).
-   Los botones, siempre sólidos. Safari no conoce prefers-reduced-transparency: el vidrio va siempre y la excepción lo saca */
+/* ---------- vidrio (22/12/2026, igual que en la página de celeria: los mismos números) ----------
+   La barra de arriba, el botón de abajo del celular (flota), los globitos de la portada y el WhatsApp de la compu.
+   Los blancos van más llenos que en la app: arriba de la foto oscura quedaban grises. Los botones, siempre sólidos.
+   Safari no conoce prefers-reduced-transparency: el vidrio va siempre y la excepción lo saca */
 :root{
-  --glass-top:rgb(255 255 255 / .62);--glass-bottom:rgb(255 255 255 / .42);--glass-wide:rgb(255 255 255 / .66);
-  --glass-edge:rgb(255 255 255 / .7);--glass-shine:rgb(255 255 255 / .95);--glass-shine-low:rgb(255 255 255 / .5);--glass-mark:rgb(28 27 33 / .08)}
+  --glass-top:rgb(255 255 255 / .62);--glass-bottom:rgb(255 255 255 / .42);--glass-wide:rgb(255 255 255 / .78);
+  --glass-edge:rgb(255 255 255 / .7);--glass-shine:rgb(255 255 255 / .95);--glass-shine-low:rgb(255 255 255 / .5)}
+.globo,.wa-flota{--glass-top:rgb(255 255 255 / .9);--glass-bottom:rgb(255 255 255 / .76)}
 @media (max-width:640px){
-  .cta-movil{left:10px;right:10px;bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 10px));padding:5px;border:1px solid var(--linea);border-radius:999px;
-    box-shadow:0 8px 28px -6px rgb(28 27 33 / .22),0 1px 3px rgb(28 27 33 / .08);transform:translateY(calc(100% + 60px))}
+  .cta-movil{left:10px;right:10px;bottom:max(10px,calc(env(safe-area-inset-bottom,0px) - 10px));padding:6px;border:1px solid var(--linea);border-radius:999px;
+    box-shadow:0 10px 30px -6px rgb(0 0 0 / .28);transform:translateY(calc(100% + 60px))}
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  @media (max-width:640px){
-    .cta-movil{background:linear-gradient(to bottom,var(--glass-top),var(--glass-bottom));-webkit-backdrop-filter:blur(9px) saturate(1.9);backdrop-filter:blur(9px) saturate(1.9);
+  .nav{background:none}
+  .nav-links a:not(:hover){color:#3F3D45}   /* más oscuros: con la foto atrás se leían poco */
+  .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--glass-wide);-webkit-backdrop-filter:blur(14px) saturate(1.8);backdrop-filter:blur(14px) saturate(1.8)}
+  .globo,.cta-movil{background:linear-gradient(to bottom,var(--glass-top),var(--glass-bottom));-webkit-backdrop-filter:blur(9px) saturate(1.9);backdrop-filter:blur(9px) saturate(1.9);
+    border:1px solid var(--glass-edge);box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px var(--glass-shine-low),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1)}
+  @media (min-width:641px){
+    .wa-flota,.wa-flota:hover{background:linear-gradient(to bottom,var(--glass-top),var(--glass-bottom));-webkit-backdrop-filter:blur(9px) saturate(1.9);backdrop-filter:blur(9px) saturate(1.9);
       border-color:var(--glass-edge);box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px var(--glass-shine-low),0 10px 30px -6px rgb(0 0 0 / .28),0 1px 3px rgb(0 0 0 / .1)}
   }
-  @media (min-width:641px){
-    .nav{background:none}
-    .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--glass-wide);-webkit-backdrop-filter:blur(14px) saturate(1.8);backdrop-filter:blur(14px) saturate(1.8)}
-  }
 }
-@media (prefers-reduced-transparency:reduce){.cta-movil,.nav::before{background:#fff}}
+@media (prefers-reduced-transparency:reduce){.cta-movil,.globo,.nav::before{background:#fff}@media (min-width:641px){.wa-flota,.wa-flota:hover{background:#fff}}}
