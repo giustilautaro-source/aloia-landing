@@ -1028,7 +1028,8 @@ dialog.prueba.es-listo{width:min(440px,calc(100vw - 32px))}
 /* la barra de arriba flota sobre la foto, igual que en la app (Lautaro: "en la landing, aplicar ese efecto que queda bueno"):
    una píldora, como el botón de abajo del celular. No ocupa lugar: la portada empieza arriba de todo y deja el espacio */
 .nav{--nav-alto:80px;height:var(--nav-alto);margin-bottom:calc(var(--nav-alto) * -1);padding:12px 24px 0;background:none;border:0;pointer-events:none}
-.nav-in{--glass-top:rgb(255 255 255 / .88);--glass-bottom:rgb(255 255 255 / .72);height:66px;padding:0 14px 0 28px;border:1px solid var(--linea);border-radius:999px;background:#fff;
+/* de punta a punta (Lautaro): el logo a la izquierda y los botones a la derecha, sin el tope de 1180 px */
+.nav-in{--glass-top:rgb(255 255 255 / .88);--glass-bottom:rgb(255 255 255 / .72);max-width:none;height:66px;padding:0 14px 0 28px;border:1px solid var(--linea);border-radius:999px;background:#fff;
   box-shadow:0 10px 30px -6px rgb(0 0 0 / .28);pointer-events:auto}
 .portada{padding-top:calc(96px + 76px)}
 html{scroll-padding-top:56px}   /* al ir a una parte desde el menú, que la barra no tape el cartelito de arriba del título */
